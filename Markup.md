@@ -23,6 +23,29 @@ Colors are
 
 ![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/245725/98403852-e6c11300-2069-11eb-80af-01b9f0395027.gif)
 
+| Markup | {{ColorText}} | {{ColorTransform}} | {{ColorError}} | {{ColorObjName}} | {{ColorReset}} |
+| :--: | :--: | :--: | :--: | :--: | :--: |
+| Effect | Default text color | Default transformation color | Default error color | Default name color | Used to reset preceeding colors |
+
+| Markup | {{ColorBlack}} | {{ColorWhite}} | {{ColorRed}} | {{ColorLime}} | {{ColorBlue}} |{{ColorYellow}} |{{ColorCyan}} |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| Effect | Black | White | Red | Lime | Blue | Yellow | Cyan|
+
+| Markup | {{ColorPink}} | {{ColorSilver}} | {{ColorGray}} | {{ColorMaroon}} | {{ColorOlive}} |{{ColorGreen}} |{{ColorPurple}} |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| Effect | Pink | Silver| Gray| Maroon | Olive| Green | Purple|
+
+| Markup | {{ColorTeal}} | {{ColorNavy}} | {{ColorOrange}} |
+| :--: | :--: | :--: | :--: |
+| Effect | Teal| Navy | Orange | 
+
+#### Special Colors
+The following colors are animated text effects. **Blink** and **Fade** can also be colored as seen in the example aboth, since they act as a secondary effect. They can therefore the combined with other colors or effects.
+| Markup | {{ColorRainbow}} | {{ColorBlink}} | {{ColorFade}} |
+| :--: | :--: | :--: | :--: |
+| Effect | Rainbow effect| Text blinks in an interval | Texts fades in and out | 
+
+
 # Icons
 
 #### Important Icons
