@@ -32,10 +32,11 @@ Colors are
 
 #### Dynamic Icons
 Its possible to render specific item icons as well. 
-Example: `{{Collectible1}}` will render the "Sad Onion" as an icon
+
+**Example**: `{{Collectible1}}` will render the "Sad Onion"![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png) as an icon
 | Markup | {{Collectible}} | {{Collectible[ITEMID]}} | {{Trinket}} | {{Trinket[ITEMID]}} |
 | :--: | :--: | :--: | :--: | :--: |
-| **Icon** | ![icon_6_2](https://user-images.githubusercontent.com/245725/98408026-dc564780-2070-11eb-8c89-56f0b50d25ae.png) | | ![icon_6_4](https://user-images.githubusercontent.com/245725/98408029-dceede00-2070-11eb-827a-a66e39d02b52.png) | |
+| **Icon** | ![icon_6_2](https://user-images.githubusercontent.com/245725/98408026-dc564780-2070-11eb-8c89-56f0b50d25ae.png) | ![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png) | ![icon_6_4](https://user-images.githubusercontent.com/245725/98408029-dceede00-2070-11eb-827a-a66e39d02b52.png) |![trinket_001_swallowedpenny](https://user-images.githubusercontent.com/245725/98411517-78368200-2076-11eb-8f6b-e67b6efb048b.png) |
 
 #### Numbers
 | Markup | {{0}} | {{1}} | {{2}} | {{3}} | {{4}} | {{5}} | {{6}} | {{7}} | {{8}} | {{9}} | {{10}} | {{11}} | {{12}} |
@@ -100,15 +101,18 @@ Example: `{{Collectible1}}` will render the "Sad Onion" as an icon
 | {{IsaacsRoom}}| ![icon_6_9](https://user-images.githubusercontent.com/245725/98408035-de200b00-2070-11eb-98f6-bc4417a0137c.png) |
 | {{BarrenRoom}}| ![icon_6_10](https://user-images.githubusercontent.com/245725/98408036-deb8a180-2070-11eb-8733-1a28db9d4ca0.png) |
 
-![icon_7_0](https://user-images.githubusercontent.com/245725/98408037-deb8a180-2070-11eb-9b5d-7681dadb0cd0.png)
-![icon_7_1](https://user-images.githubusercontent.com/245725/98408039-deb8a180-2070-11eb-95e6-482a6246fcab.png)
-![icon_7_2](https://user-images.githubusercontent.com/245725/98408040-df513800-2070-11eb-9e7a-2fb314269dec.png)
-![icon_7_3](https://user-images.githubusercontent.com/245725/98408044-df513800-2070-11eb-823e-f6fafb6ae793.png)
-![icon_7_4](https://user-images.githubusercontent.com/245725/98408046-df513800-2070-11eb-915f-715c06170b80.png)
-![icon_7_5](https://user-images.githubusercontent.com/245725/98408048-dfe9ce80-2070-11eb-99c7-9b2cf7f83d09.png)
-![icon_7_6](https://user-images.githubusercontent.com/245725/98408049-dfe9ce80-2070-11eb-86fa-073f3f5ace70.png)
-![icon_7_7](https://user-images.githubusercontent.com/245725/98408051-e0826500-2070-11eb-906d-673b23e9922d.png)
-![icon_7_8](https://user-images.githubusercontent.com/245725/98408053-e0826500-2070-11eb-9312-b1574eee1707.png)
-![icon_7_9](https://user-images.githubusercontent.com/245725/98408054-e11afb80-2070-11eb-8292-19c5a76fa131.png)
-![icon_7_10](https://user-images.githubusercontent.com/245725/98408057-e11afb80-2070-11eb-912e-0e236362065b.png)
-![icon_7_11](https://user-images.githubusercontent.com/245725/98408058-e11afb80-2070-11eb-8dfb-c8e085cec4c2.png)
+#### Room shape Icons
+| Markup | Icon |
+| :--: | :--: |
+| {{Room}}| ![icon_7_0](https://user-images.githubusercontent.com/245725/98408037-deb8a180-2070-11eb-9b5d-7681dadb0cd0.png) |
+| {{RoomSmallHorizontal}}| ![icon_7_1](https://user-images.githubusercontent.com/245725/98408039-deb8a180-2070-11eb-95e6-482a6246fcab.png) |
+| {{RoomSmallVertical}}| ![icon_7_2](https://user-images.githubusercontent.com/245725/98408040-df513800-2070-11eb-9e7a-2fb314269dec.png) |
+| {{RoomLongVertical}}| ![icon_7_3](https://user-images.githubusercontent.com/245725/98408044-df513800-2070-11eb-823e-f6fafb6ae793.png) |
+| {{RoomLongHorizontal}}| ![icon_7_4](https://user-images.githubusercontent.com/245725/98408046-df513800-2070-11eb-915f-715c06170b80.png) |
+| {{RoomLongThinVertical}}| ![icon_7_5](https://user-images.githubusercontent.com/245725/98408048-dfe9ce80-2070-11eb-99c7-9b2cf7f83d09.png) |
+| {{RoomLongThinHorizontal}}| ![icon_7_6](https://user-images.githubusercontent.com/245725/98408049-dfe9ce80-2070-11eb-86fa-073f3f5ace70.png) |
+| {{RoomXL}}| ![icon_7_7](https://user-images.githubusercontent.com/245725/98408051-e0826500-2070-11eb-906d-673b23e9922d.png) |
+| {{RoomL}}| ![icon_7_8](https://user-images.githubusercontent.com/245725/98408053-e0826500-2070-11eb-9312-b1574eee1707.png) |
+| {{RoomLTopLeft}}| ![icon_7_9](https://user-images.githubusercontent.com/245725/98408054-e11afb80-2070-11eb-8292-19c5a76fa131.png) |
+| {{RoomLBottomLeft}}| ![icon_7_10](https://user-images.githubusercontent.com/245725/98408057-e11afb80-2070-11eb-912e-0e236362065b.png) |
+| {{RoomLBottomRight}}| ![icon_7_11](https://user-images.githubusercontent.com/245725/98411883-2d693a00-2077-11eb-9da0-b3d67e688355.png)|
