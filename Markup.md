@@ -30,6 +30,12 @@ Colors are
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | **Icon** | ![icon_3_0](https://user-images.githubusercontent.com/245725/98407993-d5c7d000-2070-11eb-80aa-15ba6bdd93e4.png) | ![icon_3_1](https://user-images.githubusercontent.com/245725/98407994-d6606680-2070-11eb-82db-e6878d63156d.png) | ![icon_3_2](https://user-images.githubusercontent.com/245725/98407995-d6606680-2070-11eb-9659-08531d89bb6a.png) |![icon_3_3](https://user-images.githubusercontent.com/245725/98407996-d6606680-2070-11eb-8a10-f97398e2d1e4.png) | (No icon) |
 
+#### Dynamic Icons
+Its possible to render specific item icons as well. 
+Example: `{{Collectible1}}` will render the "Sad Onion" as an icon
+| Markup | {{Collectible}} | {{Collectible[ITEMID]}} | {{Trinket}} | {{Trinket[ITEMID]}} |
+| :--: | :--: | :--: | :--: | :--: |
+| **Icon** | ![icon_6_2](https://user-images.githubusercontent.com/245725/98408026-dc564780-2070-11eb-8c89-56f0b50d25ae.png) | | ![icon_6_4](https://user-images.githubusercontent.com/245725/98408029-dceede00-2070-11eb-827a-a66e39d02b52.png) | |
 
 #### Numbers
 | Markup | {{0}} | {{1}} | {{2}} | {{3}} | {{4}} | {{5}} | {{6}} | {{7}} | {{8}} | {{9}} | {{10}} | {{11}} | {{12}} |
@@ -55,3 +61,54 @@ Colors are
 | {{CoinHeart}}| ![icon_2_5](https://user-images.githubusercontent.com/245725/98407989-d52f3980-2070-11eb-8c5a-32c4260840b9.png) |
 | {{HalfCoinHeart}}| ![icon_2_6](https://user-images.githubusercontent.com/245725/98407990-d52f3980-2070-11eb-8057-6ce3f55792da.png) |
 | {{EmptyCoinHeart}}| ![icon_2_7](https://user-images.githubusercontent.com/245725/98407992-d5c7d000-2070-11eb-8589-0046bc7e6390.png) |
+
+#### Pickups
+| Markup | Icon |
+| :--: | :--: |
+| {{Key}}| ![icon_4_0](https://user-images.githubusercontent.com/245725/98407997-d6f8fd00-2070-11eb-8a75-0c093c467e17.png) |
+| {{GoldenKey}}| ![icon_4_1](https://user-images.githubusercontent.com/245725/98407999-d6f8fd00-2070-11eb-9867-1f8f2edbe81a.png) |
+| {{Bomb}}| ![icon_4_2](https://user-images.githubusercontent.com/245725/98408000-d7919380-2070-11eb-9404-a7d56e84ba2b.png) |
+| {{GoldenBomb}}| ![icon_4_3](https://user-images.githubusercontent.com/245725/98408001-d7919380-2070-11eb-81a3-eced15589347.png) |
+| {{Coin}}| ![icon_4_4](https://user-images.githubusercontent.com/245725/98408002-d7919380-2070-11eb-8a5a-fd5741a6eeb0.png) |
+| {{Rune}}| ![icon_4_5](https://user-images.githubusercontent.com/245725/98408003-d82a2a00-2070-11eb-89dc-3ccee4f9bc5e.png) |
+| {{Card}}| ![icon_4_6](https://user-images.githubusercontent.com/245725/98408004-d82a2a00-2070-11eb-8638-b3291f43688c.png) |
+| {{RedCard}}| ![icon_4_7](https://user-images.githubusercontent.com/245725/98408005-d8c2c080-2070-11eb-9e34-b103f75d2ae2.png) |
+| {{Pill}}| ![icon_4_8](https://user-images.githubusercontent.com/245725/98408006-d8c2c080-2070-11eb-946d-4b7c6ad6b17c.png) |
+| {{Battery}}| ![icon_4_9](https://user-images.githubusercontent.com/245725/98408007-d8c2c080-2070-11eb-8eb7-0115e8f9dd11.png) |
+| {{Slotmachine}}| ![icon_6_3](https://user-images.githubusercontent.com/245725/98408028-dc564780-2070-11eb-81d0-818b61840e93.png)|
+
+#### Room & Map Icons
+| Markup | Icon |
+| :--: | :--: |
+| {{Shop}}| ![icon_5_0](https://user-images.githubusercontent.com/245725/98408009-d95b5700-2070-11eb-8a4a-154216a56ca3.png) |
+| {{SecretRoom}}| ![icon_5_1](https://user-images.githubusercontent.com/245725/98408010-d95b5700-2070-11eb-991a-22405b13f691.png) |
+| {{SuperSecretRoom}}| ![icon_5_2](https://user-images.githubusercontent.com/245725/98408011-d9f3ed80-2070-11eb-9bad-99761a80f9ef.png) |
+| {{Library}}| ![icon_5_3](https://user-images.githubusercontent.com/245725/98408012-d9f3ed80-2070-11eb-8a26-e83940423398.png) |
+| {{TreasureRoom}}| ![icon_5_4](https://user-images.githubusercontent.com/245725/98408013-d9f3ed80-2070-11eb-9d26-53cfabbdef07.png) |
+| {{AngelRoom}}| ![icon_5_5](https://user-images.githubusercontent.com/245725/98408014-da8c8400-2070-11eb-9629-db8951c1ccd4.png) |
+| {{DevilRoom}}|![icon_5_10](https://user-images.githubusercontent.com/245725/98408023-dbbdb100-2070-11eb-95ee-14cfa347f86a.png)  |
+| {{MiniBoss}}| ![icon_5_6](https://user-images.githubusercontent.com/245725/98408017-da8c8400-2070-11eb-99e9-631851029715.png)|
+| {{BossRoom}}| ![icon_5_7](https://user-images.githubusercontent.com/245725/98408019-db251a80-2070-11eb-8ec7-1c562ddc76d4.png) |
+| {{ChallengeRoom}}| ![icon_5_8](https://user-images.githubusercontent.com/245725/98408020-db251a80-2070-11eb-8bea-3524e17a96ff.png) |
+| {{BossRushRoom}}| ![icon_5_9](https://user-images.githubusercontent.com/245725/98408022-db251a80-2070-11eb-8cb6-19e4b421bbeb.png)|
+| {{CursedRoom}}| ![icon_6_0](https://user-images.githubusercontent.com/245725/98408024-dbbdb100-2070-11eb-9d0a-1b7360d335c7.png) |
+| {{SacrificeRoom}}| ![icon_6_1](https://user-images.githubusercontent.com/245725/98408025-dc564780-2070-11eb-9c14-4c9710128460.png) |
+| {{ArcadeRoom}}| ![icon_6_5](https://user-images.githubusercontent.com/245725/98408030-dceede00-2070-11eb-936e-4d5f60948b50.png) |
+| {{GreedTreasureRoom}}| ![icon_6_6](https://user-images.githubusercontent.com/245725/98408031-dd877480-2070-11eb-9d10-41a7544d8362.png) |
+| {{DiceRoom}}| ![icon_6_7](https://user-images.githubusercontent.com/245725/98408032-dd877480-2070-11eb-8e78-b226bb92c78c.png) |
+| {{ChestRoom}}| ![icon_6_8](https://user-images.githubusercontent.com/245725/98408034-de200b00-2070-11eb-9fa8-501e2beba84a.png) |
+| {{IsaacsRoom}}| ![icon_6_9](https://user-images.githubusercontent.com/245725/98408035-de200b00-2070-11eb-98f6-bc4417a0137c.png) |
+| {{BarrenRoom}}| ![icon_6_10](https://user-images.githubusercontent.com/245725/98408036-deb8a180-2070-11eb-8733-1a28db9d4ca0.png) |
+
+![icon_7_0](https://user-images.githubusercontent.com/245725/98408037-deb8a180-2070-11eb-9b5d-7681dadb0cd0.png)
+![icon_7_1](https://user-images.githubusercontent.com/245725/98408039-deb8a180-2070-11eb-95e6-482a6246fcab.png)
+![icon_7_2](https://user-images.githubusercontent.com/245725/98408040-df513800-2070-11eb-9e7a-2fb314269dec.png)
+![icon_7_3](https://user-images.githubusercontent.com/245725/98408044-df513800-2070-11eb-823e-f6fafb6ae793.png)
+![icon_7_4](https://user-images.githubusercontent.com/245725/98408046-df513800-2070-11eb-915f-715c06170b80.png)
+![icon_7_5](https://user-images.githubusercontent.com/245725/98408048-dfe9ce80-2070-11eb-99c7-9b2cf7f83d09.png)
+![icon_7_6](https://user-images.githubusercontent.com/245725/98408049-dfe9ce80-2070-11eb-86fa-073f3f5ace70.png)
+![icon_7_7](https://user-images.githubusercontent.com/245725/98408051-e0826500-2070-11eb-906d-673b23e9922d.png)
+![icon_7_8](https://user-images.githubusercontent.com/245725/98408053-e0826500-2070-11eb-9312-b1574eee1707.png)
+![icon_7_9](https://user-images.githubusercontent.com/245725/98408054-e11afb80-2070-11eb-8292-19c5a76fa131.png)
+![icon_7_10](https://user-images.githubusercontent.com/245725/98408057-e11afb80-2070-11eb-912e-0e236362065b.png)
+![icon_7_11](https://user-images.githubusercontent.com/245725/98408058-e11afb80-2070-11eb-8dfb-c8e085cec4c2.png)
