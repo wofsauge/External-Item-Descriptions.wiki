@@ -107,6 +107,25 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 | {{IsaacsRoom}}| ![icon_6_9](https://user-images.githubusercontent.com/245725/98408035-de200b00-2070-11eb-98f6-bc4417a0137c.png) |
 | {{BarrenRoom}}| ![icon_6_10](https://user-images.githubusercontent.com/245725/98408036-deb8a180-2070-11eb-8733-1a28db9d4ca0.png) |
 
+#### Transformation Icons
+Any Icon can be used as a Transformation icon. See more details on that topic in the "Add transformations" topic
+| Markup | Icon |
+| :--: | :--: |
+| {{CustomTransformation}}| ![transform_4_1](https://user-images.githubusercontent.com/245725/98424410-f05e7100-2091-11eb-8a6c-c86e628d84f9.png) |
+| {{Guppy}}| ![transform_2_0](https://user-images.githubusercontent.com/245725/98424403-ee94ad80-2091-11eb-8d98-791b8019b194.png) |
+| {{LordoftheFlies}}| ![transform_0_1](https://user-images.githubusercontent.com/245725/98424400-ed638080-2091-11eb-8e28-04ff80b78123.png) |
+| {{FunGuy}}| ![transform_2_1](https://user-images.githubusercontent.com/245725/98424405-ef2d4400-2091-11eb-8e4b-0877e52121af.png) |
+| {{Seraphim}}| ![transform_0_2](https://user-images.githubusercontent.com/245725/98424402-ee94ad80-2091-11eb-9a45-907b18777749.png) |
+| {{Bob}}| ![transform_3_1](https://user-images.githubusercontent.com/245725/98424408-efc5da80-2091-11eb-9671-7d819144c141.png) |
+| {{Spun}}| ![transform2_1_2](https://user-images.githubusercontent.com/245725/98424415-f0f70780-2091-11eb-9a9d-184ea32a4fa4.png) |
+| {{Mom}}| ![transform_3_0](https://user-images.githubusercontent.com/245725/98424406-ef2d4400-2091-11eb-83c7-e952935c2633.png) |
+| {{Conjoined}}| ![transform2_1_0](https://user-images.githubusercontent.com/245725/98424411-f05e7100-2091-11eb-9228-eaac3dc88862.png) |
+| {{Leviathan}}| ![transform2_1_1](https://user-images.githubusercontent.com/245725/98424413-f05e7100-2091-11eb-9eed-bfd9b45e2f72.png) |
+| {{OhCrap}}| ![transform2_2_2](https://user-images.githubusercontent.com/245725/98424416-f0f70780-2091-11eb-91e4-64aa33abf70e.png) |
+| {{Bookworm}}| ![transform_4_0](https://user-images.githubusercontent.com/245725/98424409-efc5da80-2091-11eb-8ba4-cce444496ace.png) |
+| {{SpiderBaby}}| ![transform2_3_2](https://user-images.githubusercontent.com/245725/98424418-f18f9e00-2091-11eb-93f9-b6f644d49d7b.png) |
+| {{SuperBum}}| ![transform_0_0](https://user-images.githubusercontent.com/245725/98424420-f18f9e00-2091-11eb-90e8-c7c7f4b702ff.png) |
+
 #### Room shape Icons
 | Markup | Icon |
 | :--: | :--: |
