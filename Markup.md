@@ -31,7 +31,13 @@ Colors are
 | **Icon** | ![icon_3_0](https://user-images.githubusercontent.com/245725/98407993-d5c7d000-2070-11eb-80aa-15ba6bdd93e4.png) | ![icon_3_1](https://user-images.githubusercontent.com/245725/98407994-d6606680-2070-11eb-82db-e6878d63156d.png) | ![icon_3_2](https://user-images.githubusercontent.com/245725/98407995-d6606680-2070-11eb-9659-08531d89bb6a.png) |![icon_3_3](https://user-images.githubusercontent.com/245725/98407996-d6606680-2070-11eb-8a10-f97398e2d1e4.png) | (No icon) |
 
 #### Dynamic Icons
-Its possible to render specific item icons as well. 
+Its possible to render specific item icons as well, using the following markup and **replacing the `[ITEMID]`** with the desired id of the item to render. 
+
+**Modded items work,** too, but make sure to use the an dynamic itemid definition like this:  
+```
+local itemId = Isaac.GetItemIdByName("My Item")
+local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
+```
 
 **Example**: `{{Collectible1}}` will render the "Sad Onion"![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png) as an icon
 | Markup | {{Collectible}} | {{Collectible[ITEMID]}} | {{Trinket}} | {{Trinket[ITEMID]}} |
