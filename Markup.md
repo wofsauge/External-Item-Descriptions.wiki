@@ -14,7 +14,9 @@ Some frequently used markup objects do have shortcut representations to make it 
 * `\2` or `↓` = {{ArrowDown}} = Red "negative" arrow icon
 * `\3` or `!!!` = {{Warning}} = Yellow "warning" exclamation icon
 * `{{CR}}` = {{ColorReset}} = Color reset (see Color Paragraph)
+* `\7` or `\007` = Bulletpoint character (circle)
 * `ǂ` = {{Hashtag}} = adds a # Hashtag into the description without causing the start of a new line
+* {{Blank}} = Invisible Icon 
 
 # Colors
 Colors are
