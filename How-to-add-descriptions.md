@@ -27,7 +27,7 @@ EID:addPill(id, description, itemName, language)
 * `EID:addCollectible(1, "Some text", "New name")` -- Overrides the description for "Sad Onion" and renames it into "New name" ![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png)
 *  Seting a russian translation for a custom item:
 ```lua
-local myItemId= Isaac.GetItemIdByName("My Item Name");
+local myItemId = Isaac.GetItemIdByName("My Item Name");
 EID:addCollectible(myItemId, "водка лучше пива", "Блядь", "ru")
 ```
 
