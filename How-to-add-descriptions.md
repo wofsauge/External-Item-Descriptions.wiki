@@ -74,7 +74,7 @@ _Explanation of the lines_:
 2. `↑ space after icon` -- Line starts with markup. Use **Markup icon as bulletpoint** icon
 3. `↓no space after icon` -- No space after icon will render the **icon at the start of the text**, rather than as a bulletpoint
 4. `{{Heart}} a custom icon as bulletpoint` -- Same as 2. but with an explicit icon markup definition
-5. `{{Blank}}` -- Renders an **empty line** without bulletpoint or text. Good for spacing things
+5. `{{Blank}}` -- (a Line with only a {{Blank}} in it) Renders an **empty line** without bulletpoint or text. Good for spacing things
 6. `{{Blank}} A line without a bulletpoint` -- Renders the text **without any bulletpoint**
 
 
