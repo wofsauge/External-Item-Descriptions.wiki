@@ -1,6 +1,6 @@
 Descriptions are the core feature of EID. They describe the effect of the item in a short, precise and easy to understand way.
 
-## Adding descriptions
+# Adding descriptions
 EID-Descriptions can be added to any item or entity of the game. To do this, the EID API provides the following functions:
 ```lua
 -- For Collectibles.     Optional parameters: itemName, language
@@ -22,7 +22,7 @@ EID:addPill(id, description, itemName, language)
 * Valid **languages** are: `en_us`(english),`fr`(French) ,`pl`(Polish) ,`spa`(Spanish) ,`pt`(Portuguese) and `ru`(Russian) 
 
 
-#### **Examples**
+## **Examples**
 * `EID:addCollectible(1, "Some text")` -- Overrides the description for "Sad Onion" ![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png)
 * `EID:addCollectible(1, "Some text", "New name")` -- Overrides the description for "Sad Onion" and renames it into "New name" ![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png)
 *  Seting a russian translation for a custom item:
@@ -31,14 +31,18 @@ local myItemId= Isaac.GetItemIdByName("My Item Name");
 EID:addCollectible(myItemId, "водка лучше пива", "Блядь", "ru")
 ```
 
-### Adding descriptions to any entity
+## Adding descriptions to any entity
+In addition to adding descriptions to items, it is also possible to add descriptions to any entity of the game. this can be achieved with the following function:
 ```lua
 -- For any entity.       Optional parameters: language
--- when subtype is -1 or empty, it will affect all subtypes of that entity
 EID:addEntity(id, variant, subtype, entityName, description, language)
 ```
+* **id**, **variant** and **subtype** define the specific entity. When subtype is -1 or empty, it will affect all subtypes of that entity.
+* **entityName** will be the text that is displayed in the "name" field of the description
+* **description** is the description of the entity
+* **language** (Optional) Can be used to add the description into a specific language-pack
 
-# Formating a description
+# Descriptions and Formatting
 Descriptions are defined using a single string.
 
 
