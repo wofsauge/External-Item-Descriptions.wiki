@@ -1,0 +1,45 @@
+All transformations are defined by a unique identifier and a list of displaynames.
+
+The vanilla transformation-identifiers are listed in a seperate enum: `EID.TRANSFORMATION`
+
+## Adding a new Transformation
+
+```lua
+-- Create Transformation object
+-- Format: UniqueName, Displayname, Language (default:"en_us")
+EID:createTransformation("NewTransform1", "New transformation")
+-- Add russian display name to created Transformation
+EID:createTransformation("NewTransform1", "New russian transformation", "ru")
+
+-- Assign Transformation to My Reflection
+EID:assignTransformation("collectible", 5, "NewTransform1")
+```
+![unknown](https://user-images.githubusercontent.com/245725/99461310-e2caa600-2931-11eb-8e9a-0c52dfabbad0.png)
+
+## Adding multiple Transformations
+Its possible to assign as many transformations to an entity as you wish. To accomplish this, seperate the transformation identifiers using a Comma `,`
+```lua
+EID:assignTransformation("collectible", 5, EID.TRANSFORMATION["GUPPY"]..",NewTransform1,"..EID.TRANSFORMATION["MUSHROOM"])
+-- OR use the ids directly
+EID:assignTransformation("collectible", 5, "1,NewTransform1,2")
+```
+
+![multi Transforms](https://user-images.githubusercontent.com/245725/99461308-e2320f80-2931-11eb-91fe-d6bebcb6fb33.png)
+## Adding Transformation icon
+The icon of each Transformation is determined by the transformations unique Identifier. 
+
+**If no icon is found**, it will use the default transformation icon ![default transformation](https://user-images.githubusercontent.com/245725/98424410-f05e7100-2091-11eb-8a6c-c86e628d84f9.png)
+
+To add an icon to a transformation, you need to create a new icon with the same unique identifier as your transformation.
+```lua
+local dummySprite = Sprite()
+dummySprite:Load("gfx/eid_inline_icons.anm2", true)
+-- Add icon with the same Identifier as the transformation (NewTransform1)
+EID:addIcon("NewTransform1", "hearts", 2, 9, 9, -1, 0, dummySprite)
+
+-- The icon will now be assigned to this transformation entry:
+EID:createTransformation("NewTransform1", "New transformation")
+```
+
+![multi Transforms](https://user-images.githubusercontent.com/245725/99461308-e2320f80-2931-11eb-91fe-d6bebcb6fb33.png)
+
