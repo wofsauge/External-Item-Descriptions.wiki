@@ -24,7 +24,7 @@ EID:assignTransformation("collectible", 5, EID.TRANSFORMATION["GUPPY"]..",NewTra
 EID:assignTransformation("collectible", 5, "1,NewTransform1,2")
 ```
 
-![multi Transforms](https://user-images.githubusercontent.com/245725/99461308-e2320f80-2931-11eb-91fe-d6bebcb6fb33.png)
+![multi Transforms](https://user-images.githubusercontent.com/245725/99463264-a7ca7180-2935-11eb-8f90-b0d4ae790484.png)
 ## Adding Transformation icon
 The icon of each Transformation is determined by the transformations unique Identifier. 
 
@@ -40,6 +40,5 @@ EID:addIcon("NewTransform1", "hearts", 2, 9, 9, -1, 0, dummySprite)
 -- The icon will now be assigned to this transformation entry:
 EID:createTransformation("NewTransform1", "New transformation")
 ```
-
-![multi Transforms](https://user-images.githubusercontent.com/245725/99461308-e2320f80-2931-11eb-91fe-d6bebcb6fb33.png)
+![custom icon](https://user-images.githubusercontent.com/245725/99463372-e102e180-2935-11eb-90d1-7d79f52577e1.png)
 
