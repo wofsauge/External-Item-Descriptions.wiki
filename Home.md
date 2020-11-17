@@ -5,5 +5,5 @@ Tutorials:
 * [Add Transformations](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Transformations)
 * [Markup](https://github.com/wofsauge/External-Item-Descriptions/wiki/Markup)
 
-
-* [Legacy API Informations](https://github.com/wofsauge/External-Item-Descriptions/wiki/Legacy-Feature-support)
+Compatibility:
+* [Legacy API](https://github.com/wofsauge/External-Item-Descriptions/wiki/Legacy-Feature-support)
