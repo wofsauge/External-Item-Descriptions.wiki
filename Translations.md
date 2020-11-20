@@ -18,7 +18,7 @@ The Following translations are available:
    * 100% (Done) by Arroyo Purroy
    * need reevaluation
 * **Polish**: "pl" 
-   * ? % done by Rickyy
+   * first 362 collectibles done by Rickyy
    * need reevaluation
 * **Bulgarian**: "bul" 
    * first 250 Collectibles, by Gothika_47
