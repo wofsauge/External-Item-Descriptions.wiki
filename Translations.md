@@ -24,5 +24,4 @@ The Following translations are available:
    * first 250 Collectible desciprions and names, by Gothika_47
    * need reevaluation
 * **Turkish**: "turkish" 
-   * 0% done by trotskyist
-   * need reevaluation
+   * 15% done by Mert Dutal
