@@ -15,7 +15,7 @@ Functions take one argument, which contains the "current" color as a KColor obje
 #### Example:
 Adds color markup `{{ColorTwitterBlue}}` that looks like the blue of the Twitter logo
 ```lua
-EID:addColor("ColorTwitterBlue", KColor(0, 0.671875, 0.9296875, 1, 0, 0, 0))
+EID:addColor("ColorTwitterBlue", KColor(0, 0.671875, 0.9296875, 1))
 ```
 Adds color markup `{{ColorBlackBlink}}` that alters the text color every half second between white and black, while also keeping the Alpha value of the previously used color.
 ```lua
@@ -24,9 +24,9 @@ EID:addColor("ColorBlackBlink", nil, function(color)
 		local animTime = Game():GetFrameCount() % maxAnimTime
 		color = EID:copyKColor(color) or EID:getTextColor()
 		if animTime < maxAnimTime / 2 then
-			color = KColor(0, 0, 0, 1 * color.Alpha, 0, 0, 0)
+			color = KColor(0, 0, 0, 1 * color.Alpha)
 		else
-			color = KColor(1, 1, 1, 1 * color.Alpha, 0, 0, 0)
+			color = KColor(1, 1, 1, 1 * color.Alpha)
 		end
 		return color
 	end
