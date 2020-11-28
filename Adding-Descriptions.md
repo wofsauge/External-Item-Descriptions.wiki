@@ -1,5 +1,8 @@
 Descriptions are the core feature of EID. They describe the effect of the item in a short, precise and easy to understand way.
 
+# Descriptions and Formatting
+See an article about it here: [>>> Descriptions <<<](https://github.com/wofsauge/External-Item-Descriptions/wiki/Descriptions-and-Formatting)
+
 # Loading order
 Item descriptions can be defined in multiple ways. EID always tries to load the descriptions in a specific order to ensure the maximum "accuracy" of a description given the installed mods.
 
@@ -52,41 +55,3 @@ EID:addEntity(id, variant, subtype, entityName, description, language)
 * **entityName** will be the text that is displayed in the "name" field of the description
 * **description** is the description of the entity
 * **language** (Optional) Can be used to add the description into a specific language-pack
-
-# Descriptions and Formatting
-Descriptions are defined using a single string.
-
-
-## New Lines
-**New lines are added with the # Character.**
-
-Every new line starts with a bulletpoint indicator or an icon. 
-
-Example:
-`"Test description#A second line#A third line"`
-
-![](https://user-images.githubusercontent.com/245725/98402052-ee32ed00-2066-11eb-9700-2323c4b33d32.png)
-## **Editing Bulletpoints**.
-The bulletpoints infront of each line can be replaced with inline Markup Icons. The mod will try to read a markup string in the first position of a new line. 
-
-**The markup needs to be followed by a space!**
-
-**Example**:
-
-_Description_:`"Some text#↑ Some text#↓Some text#{{Heart}} Some text#{{Blank}}#{{Blank}} Some text"`
-
-![bulletpoints](https://user-images.githubusercontent.com/245725/98714056-b8547800-2388-11eb-90e3-7d92423783e1.png)
-
-_Explanation of the lines_:
-
-1. `Default bulletpoint` -- Line doesnt start with something special. **Normal bulletpoint** will be rendered
-2. `↑ space after icon` -- Line starts with markup. Use **Markup icon as bulletpoint** icon
-3. `↓no space after icon` -- No space after icon will render the **icon at the start of the text**, rather than as a bulletpoint
-4. `{{Heart}} a custom icon as bulletpoint` -- Same as 2. but with an explicit icon markup definition
-5. `{{Blank}}` -- (a Line with only a {{Blank}} in it) Renders an **empty line** without bulletpoint or text. Good for spacing things
-6. `{{Blank}} A line without a bulletpoint` -- Renders the text **without any bulletpoint**
-
-
-## **Markup and inline icons**
-Every text rendered with EID does support the usage of the custom "Markup" of the mod. This allows mods to render icons and colored text inside their descriptions and objectnames.
-#### [>>> More about Markup <<<](https://github.com/wofsauge/External-Item-Descriptions/wiki/Markup)
