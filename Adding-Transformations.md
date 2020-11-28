@@ -14,6 +14,8 @@ EID:createTransformation("NewTransform1", "New russian transformation", "ru")
 -- Assign Transformation to My Reflection
 EID:assignTransformation("collectible", 5, "NewTransform1")
 ```
+**!Note:** `EID:AssignTransformation()` does overwrite existing transformations!
+
 ![unknown](https://user-images.githubusercontent.com/245725/99461310-e2caa600-2931-11eb-8e9a-0c52dfabbad0.png)
 
 ## Adding multiple Transformations
