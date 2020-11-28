@@ -39,8 +39,8 @@ EID:addPill(id, description, itemName, language)
 local myItemId = Isaac.GetItemIdByName("My Item Name");
 EID:addCollectible(myItemId, "водка лучше пива", "Блядь", "ru")
 ```
-## Adding transformations
-**TODO**
+# Adding Transformations
+See here: [>>> How to add Transformations <<<](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Transformations)
 
 ## Adding descriptions to any entity
 In addition to adding descriptions to items, it is also possible to add descriptions to any entity of the game. this can be achieved with the following function:
