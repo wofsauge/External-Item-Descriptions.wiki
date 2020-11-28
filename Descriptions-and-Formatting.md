@@ -1,18 +1,18 @@
 Descriptions are the core feature of EID. They describe the effect of the item in a short, precise and easy to understand way.
 
-# Do`s and Dont`s
+# Do's and Dont's
 * **Keep it short but precise!**
-* Important effects on top, minor stuff at the end
+* **Don`t be vague or "mysterious"** > Descriptions should always tell exactly what the item does. Keep the other stuff in the XML descriptions!
+* **Important effects on top, minor stuff at the end**
 * Keep descriptions reader friendly:
     * Short sentences or keynotes
     * Easy language
     * No "if X or Y then maybe Z or W but only when L"
 * Use Markup:
     * Positive Effects should start with a "↑" arrow, negative ones with a "↓" arrow
-    * 
-* Don`t be vague or "mysterious"
+    * Use Icons to help understand effects faster or shorten certain texts
+    * Use colors to highlight words or effects
 * Don`t tell stories or lore
-* 
 
 # Descriptions and Formatting
 Descriptions are defined using a single string.
