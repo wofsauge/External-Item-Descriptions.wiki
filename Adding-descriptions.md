@@ -39,7 +39,7 @@ EID:addPill(id, description, itemName, language)
 local myItemId = Isaac.GetItemIdByName("My Item Name");
 EID:addCollectible(myItemId, "водка лучше пива", "Блядь", "ru")
 ```
-# Adding Transformations
+## Adding Transformations
 See here: [>>> How to add Transformations <<<](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Transformations)
 
 ## Adding descriptions to any entity
