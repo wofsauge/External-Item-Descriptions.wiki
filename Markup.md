@@ -65,9 +65,9 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 ```
 
 **Example**: `{{Collectible1}}` will render the "Sad Onion"![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png) as an icon
-| Markup | {{Collectible}} | {{Collectible[ITEMID]}} | {{Trinket}} | {{Trinket[ITEMID]}} |
-| :--: | :--: | :--: | :--: | :--: |
-| **Icon** | ![icon_6_2](https://user-images.githubusercontent.com/245725/98408026-dc564780-2070-11eb-8c89-56f0b50d25ae.png) | ![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png) | ![icon_6_4](https://user-images.githubusercontent.com/245725/98408029-dceede00-2070-11eb-827a-a66e39d02b52.png) |![trinket_001_swallowedpenny](https://user-images.githubusercontent.com/245725/98411517-78368200-2076-11eb-8f6b-e67b6efb048b.png) |
+| Markup | {{Collectible}} | {{Collectible[ITEMID]}} | {{Trinket}} | {{Trinket[ITEMID]}} | {{Card[ITEMID]}}| {{Pill[ITEMID]}}|
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| **Icon** | ![icon_6_2](https://user-images.githubusercontent.com/245725/98408026-dc564780-2070-11eb-8c89-56f0b50d25ae.png) | ![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png) | ![icon_6_4](https://user-images.githubusercontent.com/245725/98408029-dceede00-2070-11eb-827a-a66e39d02b52.png) |![trinket_001_swallowedpenny](https://user-images.githubusercontent.com/245725/98411517-78368200-2076-11eb-8f6b-e67b6efb048b.png) |||
 
 #### Numbers
 | Markup | {{0}} | {{1}} | {{2}} | {{3}} | {{4}} | {{5}} | {{6}} | {{7}} | {{8}} | {{9}} | {{10}} | {{11}} | {{12}} |
