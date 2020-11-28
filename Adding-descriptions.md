@@ -1,5 +1,14 @@
 Descriptions are the core feature of EID. They describe the effect of the item in a short, precise and easy to understand way.
 
+# Loading order
+Item descriptions can be defined in multiple ways. EID always tries to load the descriptions in a specific order to ensure the maximum "accuracy" of a description given the installed mods.
+
+**The mod always tries to load the current Language first**. If it cant find anything, it tries to find something in the English translation.
+
+The order is as follows:
+
+`1. Info added using functions` > `2. Infos added using Legacy method` > `3. Infos from EID language pack files` > `4. Infos taken from the Game's XML files`
+
 # Adding descriptions
 EID-Descriptions can be added to any item or entity of the game. To do this, the EID API provides the following functions:
 ```lua
@@ -19,7 +28,7 @@ EID:addPill(id, description, itemName, language)
 * **description** is a string containing the itemdescription. See more on that [>>> further down <<<](https://github.com/wofsauge/External-Item-Descriptions/wiki/How-to-add-descriptions#descriptions-and-formatting)
 * **itemName** (Optional) Can be used to define a custom name. If not set, the mod takes the name from the ingame ItemConfig (XML-files)
 * **language** (Optional) Can be used to add the description into a specific language-pack. Default is `en_us`(english) 
-* Valid **languages** are: `en_us`(default: english), `en_us_detailed`(detailed english), `fr`(French), `pl`(Polish), `spa`(Spanish), `pt`(Portuguese), `bul`(Bulgarian) and `ru`(Russian) 
+    * List of available translations: [Translations](https://github.com/wofsauge/External-Item-Descriptions/wiki/Translations)
 
 
 ## **Examples**
