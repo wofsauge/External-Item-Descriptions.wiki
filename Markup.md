@@ -69,7 +69,7 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | **Icon** | ![icon_6_2](https://user-images.githubusercontent.com/245725/98408026-dc564780-2070-11eb-8c89-56f0b50d25ae.png) | ![collectibles_001_thesadonion](https://user-images.githubusercontent.com/245725/98411483-6bb22980-2076-11eb-8cf0-944d8ff5d2b3.png) | ![icon_6_4](https://user-images.githubusercontent.com/245725/98408029-dceede00-2070-11eb-827a-a66e39d02b52.png) |![trinket_001_swallowedpenny](https://user-images.githubusercontent.com/245725/98411517-78368200-2076-11eb-8f6b-e67b6efb048b.png) |![card1](https://user-images.githubusercontent.com/245725/100550418-21d5f100-327a-11eb-8d66-e87b051ccfa5.png) (*)|![pill1](https://user-images.githubusercontent.com/245725/100550419-226e8780-327a-11eb-96b5-82c4c21beee1.png) (*)|
 
- (*) Cards and Pill Sprites are not dynamic. They need to be added manually. See this Tutorial for help: 
+ (*) Cardfront and Pillcolor Sprites are not dynamic. New ones need to be added manually. See this Tutorial for help:  [Adding Pillcolors and Cardfront sprites](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Pillcolor--and-Cardfront--Icons)
 
 **CardIDs:**
 
