@@ -14,7 +14,7 @@ EID:createTransformation("NewTransform1", "New russian transformation", "ru")
 -- Assign Transformation to My Reflection
 EID:assignTransformation("collectible", 5, "NewTransform1")
 ```
-**!Note:** `EID:AssignTransformation()` does overwrite existing transformations!
+**!Note:** `EID:AssignTransformation()` does add to existing transformations!
 
 ![unknown](https://user-images.githubusercontent.com/245725/99461310-e2caa600-2931-11eb-8e9a-0c52dfabbad0.png)
 
@@ -27,6 +27,14 @@ EID:assignTransformation("collectible", 5, "1,NewTransform1,2")
 ```
 
 ![multi Transforms](https://user-images.githubusercontent.com/245725/99463264-a7ca7180-2935-11eb-8f90-b0d4ae790484.png)
+
+## Removing Transformations
+Its also possible to remove/unassign as many transformations of an entity as you wish. For that you can use the following function:
+```lua
+EID:removeTransformation(targetType, targetIdentifier, transformationString)
+-- Example
+EID:removeTransformation("collectible", 5, "1") -- Removes transformation "GUPPY" from My Reflection
+```
 ## Adding Transformation icon
 The icon of each Transformation is determined by the transformations unique Identifier. 
 
