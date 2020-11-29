@@ -63,3 +63,20 @@ EID:addEntity(id, variant, subtype, entityName, description, language)
 * **entityName** will be the text that is displayed in the "name" field of the description
 * **description** is the description of the entity
 * **language** (Optional) Can be used to add the description into a specific language-pack
+
+### Adding descriptions to a specific entity
+You can also add descriptions using the "GetData()" function of any Entity.
+
+```lua
+-- If adding a string, it will interpret it as a Description
+someEntityObj:GetData()["EID_Description"] = "An entity specific description#And its init seed: ".. someEntityObj.InitSeed
+
+-- Adding a table does allow for defining more Informations to display, like Name, Descriptions and Transformations
+-- All of the possible table entries are optional
+local descTable = {
+    ["Name"] = "Some Obj with seed ".. v.InitSeed , -- Display name of Entity
+    ["Description"] = "An entity specific description#And its init seed: ".. someEntityObj.InitSeed -- Description
+    ["Transformation"] = "1,2" -- Transformations
+} 
+someEntityObj:GetData()["EID_Description"] = descTable
+```
