@@ -10,7 +10,7 @@ Item descriptions can be defined in multiple ways. EID always tries to load the 
 
 The order is as follows:
 
-`1. Info added using functions` > `2. Infos added using Legacy method` > `3. Infos from EID language pack files` > `4. Infos taken from the Game's XML files`
+`1. Info added using Entity:GetData()["EID_Description"]` > `2. Info added using functions` > `3. Infos added using Legacy method` > `4. Infos from EID language pack files` > `5. Infos taken from the Game's XML files`
 
 # Pre requirement
 It is important to check, if EID is loaded before calling any function. To do this, encase any EID function calls in an if-statement:
