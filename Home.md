@@ -21,3 +21,7 @@ Informations:
 
 Compatibility:
 * [Legacy API](https://github.com/wofsauge/External-Item-Descriptions/wiki/Legacy-Feature-support)
+
+***
+
+Anything unclear or needs documentation? Just create an issue for it or message me on Discord.
