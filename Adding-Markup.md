@@ -1,4 +1,24 @@
 # Icons
+Icons are small sprites that can be rendered at any position inside a text.
+
+#### Function Structure
+`EID:addIcon(shortcut, animationName, animationFrame, width, height, leftOffset, topOffset, spriteObject)`
+* `shortcut` : String that identifies this Markup object like: `{{MyIcon}}`
+* `animationName` : Name of the Animation to be played. Refers to the name used in the given .anm2 file
+* `animationFrame` : Specific frame that should be played when displaying icon. Use `-1` to play it as an animation
+* `width` : Width of the icon
+* `height` : Height of the icon
+* `leftOffset` : left Offset of the icon. Default: -1
+* `topOffset` : Top Offset of the icon. Default: 0
+* `spriteObject` : Sprite() Object that contains the loaded .anm2 file of the animation.
+
+#### Example:
+This will render an animated icon with markup `{{MyIcon}}` that displays all the possible heart-icons
+```lua
+local mySprite = Sprite()
+mySprite:Load("gfx/eid_inline_icons.anm2", true)
+EID:addIcon("MyIcon", "hearts", -1, 9, 9, -1, 0, mySprite)
+```
 
 # Colors
 Color Markup works just the same as the Icon Markup. It is a specific string encased in `{{...}}`.
@@ -9,10 +29,10 @@ Functions take one argument, which contains the "current" color as a KColor obje
 
 #### Function Structure
 `EID:addColor(Shortcut, KColor, Callback)`
-* `Shortcut` : String that identifies this Markup object like: `{{YOURNAME}}`
+* `Shortcut` : String that identifies this Markup object like: `{{MyColor}}`
 * `KColor` : KColor Object that this color should represent. Argument will be ignored when a callback is defined
 * `Callback` (Optional) : Function that should be called when this markup is called.
-#### Example:
+#### Examples:
 Adds color markup `{{ColorTwitterBlue}}` that looks like the blue of the Twitter logo
 ```lua
 EID:addColor("ColorTwitterBlue", KColor(0, 0.671875, 0.9296875, 1))
