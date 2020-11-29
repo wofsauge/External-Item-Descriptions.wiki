@@ -1,6 +1,3 @@
-# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-# ! IT IS NOT RECOMMENDED TO USE THESE FEATURES ! 
-# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 The legacy way of adding descriptions does still work, but it is recommended to use the new `EID:AddXXX()` functions to add descriptions.
 
 The new better function enables you to:
@@ -9,8 +6,9 @@ The new better function enables you to:
 * Add translated versions of any description
 ## How to use the new method: [>>> How to add descriptions <<<](https://github.com/wofsauge/External-Item-Descriptions/wiki/How-to-add-descriptions)
 
-# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-# Basics to legacy features
+***
+
+# Legacy Features
 
 The old version 2.0 of EID featured 6 global tables for mods to define their descriptions in:
 
