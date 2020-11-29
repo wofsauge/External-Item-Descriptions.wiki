@@ -1,4 +1,4 @@
-# Adding Card Front Icons ![card1](https://user-images.githubusercontent.com/245725/100550418-21d5f100-327a-11eb-8d66-e87b051ccfa5.png)
+# Adding Cardfront Icons ![card1](https://user-images.githubusercontent.com/245725/100550418-21d5f100-327a-11eb-8d66-e87b051ccfa5.png)
 To add card front icons, a new Icon object needs to be added, which has the same ID as your card. 
 
 Its advised that the Animation or frame of the referenced Sprite is at Scale:  `XScale="50" YScale="50"` . This allows for better quality and less space requirement.
