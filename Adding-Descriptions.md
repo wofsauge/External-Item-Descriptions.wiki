@@ -12,6 +12,14 @@ The order is as follows:
 
 `1. Info added using functions` > `2. Infos added using Legacy method` > `3. Infos from EID language pack files` > `4. Infos taken from the Game's XML files`
 
+# Pre requirement
+It is important to check, if EID is loaded before calling any function. To do this, encase any EID function calls in an if-statement:
+```lua
+if EID then
+    -- EID function calls here ...
+end
+```
+
 # Adding descriptions
 EID-Descriptions can be added to any item or entity of the game. To do this, the EID API provides the following functions:
 ```lua
