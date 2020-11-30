@@ -6,6 +6,8 @@ This wiki contains a lot of useful examples and lists that help you use the EID 
 
 **Further examples** can be found in the `eid_debugging.lua` file, which contains working examples for alot of features
 
+**API**: All API functions are found in the `eid_api.lua` file. They are all documented and should be easy to understand. If you need more details please contact me.
+
 ***
 
 Tutorials:
