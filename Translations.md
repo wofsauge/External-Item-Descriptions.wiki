@@ -23,8 +23,7 @@ The Following translations are available:
    * first 362 collectible descriptions done by Rickyy
    * need reevaluation
 * **Bulgarian**: "bul" 
-   * first 250 Collectible desciprions and names, by Gothika_47
-   * need reevaluation
+   * all Collectibles descripions and names, by TST_Gogo_, Gothika_47
 * **Turkish**: "turkish" 
    * 15% done by Mert Dutal
 
