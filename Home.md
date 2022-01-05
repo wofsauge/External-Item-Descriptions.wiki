@@ -12,6 +12,7 @@ This wiki contains a lot of useful examples and lists that help you use the EID 
 
 Tutorials:
 * [Add Descriptions](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-descriptions)
+* [Quick guide: Create a Language pack](https://github.com/wofsauge/External-Item-Descriptions/wiki/Quick-guide:-Create-a-Language-pack)
 * [Add Transformations](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Transformations)
 * [Add Markup (Icons, Colors, Shortcuts)](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Markup)
 * [Adding Pillcolors and Cardfront sprites](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Pillcolor--and-Cardfront--Icons)
