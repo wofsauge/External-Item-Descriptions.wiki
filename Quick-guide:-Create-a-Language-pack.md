@@ -8,6 +8,11 @@
 3. Lastly, go into the "main.lua" file found in the mod folder and in line 4, add your language code to the table. Now you can set the eid_config.lua file to your new language
 4. Optional: To add the language to MCM, you need to go into the "mod_config_menu.lua" file, line 185 and add your language to the "displayLanguage" table.
 
+## Tips when working on translation packs
+- **Always make backups!**: Always make a backup of your progress in a different folder than the EID folder. The reason is that everytime a mod has an update, the whole folder gets deleted and rewriten, therefore all your changes in there will be deleted as well. 
+- **Send updates regularily**: There are currently over 1600 descriptions to translate. Since thats a lot of work that takes time and effort, its always important to send us your current progress as a backup as well. That way, if you ever feel like not continuing on the translations anymore, the next interested person can use your progress as a starting point and not have to do everything from scratch.
+- **Start on the AB+ translation first**: The AB+ descriptions should be translated first because the Repentance descriptions are designed like an "Add-on" to ab+.
+
 ## How descriptions work
 In general, a description entry is just a table with up to 3 values. It can look like this:
 
