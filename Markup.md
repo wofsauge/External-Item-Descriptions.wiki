@@ -84,6 +84,21 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | **Icon** | ![numbers_0_0](https://user-images.githubusercontent.com/245725/98407924-c183d300-2070-11eb-8c06-53882a505f1e.png) |![numbers_0_1](https://user-images.githubusercontent.com/245725/98407925-c21c6980-2070-11eb-9727-c236f5fd834b.png) |![numbers_0_2](https://user-images.githubusercontent.com/245725/98407927-c21c6980-2070-11eb-99c8-4517b1688f0a.png) |![numbers_0_3](https://user-images.githubusercontent.com/245725/98407929-c2b50000-2070-11eb-86b3-b88589ae09af.png) |![numbers_0_4](https://user-images.githubusercontent.com/245725/98407930-c2b50000-2070-11eb-860d-292f16b9113c.png) |![numbers_0_5](https://user-images.githubusercontent.com/245725/98407933-c34d9680-2070-11eb-89b0-5b2ec611607b.png) |![numbers_0_6](https://user-images.githubusercontent.com/245725/98407934-c34d9680-2070-11eb-85e1-ef03ed05c729.png) |![numbers_0_7](https://user-images.githubusercontent.com/245725/98407936-c34d9680-2070-11eb-857a-8b2b97d81ea4.png) |![numbers_0_8](https://user-images.githubusercontent.com/245725/98407938-c3e62d00-2070-11eb-8c76-a87a700dde9d.png) |![numbers_0_9](https://user-images.githubusercontent.com/245725/98407941-c3e62d00-2070-11eb-8ec1-1aab0b1651b4.png) |![numbers_0_10](https://user-images.githubusercontent.com/245725/98407942-c47ec380-2070-11eb-8e3c-13ed0381e0c5.png) |![numbers_0_11](https://user-images.githubusercontent.com/245725/98407943-c47ec380-2070-11eb-8e51-76919394bc1b.png) |![numbers_0_12](https://user-images.githubusercontent.com/245725/98407944-c47ec380-2070-11eb-92ed-31fa9c46cf7f.png) |
 
+#### Behaviors
+| Markup | Icon |
+| :--: | :--: |
+| {{Throwable}}| ![image](https://user-images.githubusercontent.com/73142552/158037278-e4088e33-d01b-41ae-8f7c-4310740422f5.png) |
+| {{Chargeable}}| ![image](https://user-images.githubusercontent.com/73142552/158037290-170aec22-e9bd-44e1-bea2-8d82bb78e67f.png) |
+
+#### Quality
+| Markup | Icon |
+| :--: | :--: |
+| {{Quality0}} | ![image](https://user-images.githubusercontent.com/73142552/158037641-7b6f8dbf-ead5-40bb-95c6-e65a399fe358.png) |
+| {{Quality1}} | ![image](https://user-images.githubusercontent.com/73142552/158037654-065d374b-7907-4909-836b-821b472a04f6.png) |
+| {{Quality2}} | ![image](https://user-images.githubusercontent.com/73142552/158037662-5d4d8280-89b0-4644-b67f-bb67391f7dfa.png) |
+| {{Quality3}} | ![image](https://user-images.githubusercontent.com/73142552/158037685-b5e580a9-4cee-4b23-beba-7c8beb458726.png) |
+| {{Quality4}} | ![image](https://user-images.githubusercontent.com/73142552/158037692-422b3b60-7ba5-46a6-bdf8-a3e4e1192520.png) |
+
 #### Hearts
 | Markup | Icon |
 | :--: | :--: |
@@ -103,6 +118,13 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 | {{CoinHeart}}| ![icon_2_5](https://user-images.githubusercontent.com/245725/98407989-d52f3980-2070-11eb-8c5a-32c4260840b9.png) |
 | {{HalfCoinHeart}}| ![icon_2_6](https://user-images.githubusercontent.com/245725/98407990-d52f3980-2070-11eb-8057-6ce3f55792da.png) |
 | {{EmptyCoinHeart}}| ![icon_2_7](https://user-images.githubusercontent.com/245725/98407992-d5c7d000-2070-11eb-8589-0046bc7e6390.png) |
+| {{RottenHeart}} | ![image](https://user-images.githubusercontent.com/73142552/158038278-7e96ad7c-d6ab-465f-a078-0be95f9812dd.png) |
+| {{BrokenHeart}} | ![image](https://user-images.githubusercontent.com/73142552/158038302-52acffe0-351e-4403-935f-befc9d5e6464.png) |
+| {{RottenBoneHeart}} | ![image](https://user-images.githubusercontent.com/73142552/158038309-c7d525cd-0dc2-4d86-be6d-b34576ced49f.png) |
+| {{UnknownHeart}} | ![image](https://user-images.githubusercontent.com/73142552/158038343-b0da1aca-af6c-4af0-a026-48e39075c167.png) |
+| {{HolyMantleSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158038322-8b324aeb-552b-4972-9869-683fc55d73bd.png) |
+| {{HolyMantle}} | ![image](https://user-images.githubusercontent.com/73142552/158038365-af8c5309-9fb8-46d1-ae57-f378bc87b657.png) |
+
 
 #### Pickups
 | Markup | Icon |
@@ -117,7 +139,46 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 | {{RedCard}}| ![icon_4_7](https://user-images.githubusercontent.com/245725/98408005-d8c2c080-2070-11eb-9e34-b103f75d2ae2.png) |
 | {{Pill}}| ![icon_4_8](https://user-images.githubusercontent.com/245725/98408006-d8c2c080-2070-11eb-946d-4b7c6ad6b17c.png) |
 | {{Battery}}| ![icon_4_9](https://user-images.githubusercontent.com/245725/98408007-d8c2c080-2070-11eb-8eb7-0115e8f9dd11.png) |
-| {{Slotmachine}}| ![icon_6_3](https://user-images.githubusercontent.com/245725/98408028-dc564780-2070-11eb-81d0-818b61840e93.png)|
+| {{PoopPickup}}| ![icon_4_10](https://user-images.githubusercontent.com/73142552/158035947-4bcb8740-78ec-4931-9f27-6a24fc247985.png)|
+| {{GrabBag}}| ![icon_4_11](https://user-images.githubusercontent.com/73142552/158035974-059e2f3f-26ed-4302-b846-012c551ef75c.png) |
+| {{BlackSack}}| ![icon_4_12](https://user-images.githubusercontent.com/73142552/158035992-749b7ee1-e4c1-4ba1-973d-78236aeb9e7c.png) |
+
+#### Machines
+| Markup | Icon |
+| :--: | :--: |
+| {{Slotmachine}}| ![icon_6_3](https://user-images.githubusercontent.com/245725/98408028-dc564780-2070-11eb-81d0-818b61840e93.png) |
+| {{BloodDonationMachine}}| ![icon_6_4](https://user-images.githubusercontent.com/73142552/158036225-07ab8d03-9977-43a1-8c73-b552ceb059bf.png) |
+| {{FortuneTeller}}| ![FortuneTeller](https://user-images.githubusercontent.com/73142552/158036390-2290f3a4-a8f6-4799-bc62-c4c655b4347c.png) |
+| {{Confessionnal}}| ![image](https://user-images.githubusercontent.com/73142552/158036420-5a77d38e-37e1-44b2-a186-97a6ae81ba03.png) |
+| {{DonationMachine}}| ![image](https://user-images.githubusercontent.com/73142552/158036437-f1360732-346d-45e3-adf2-ed9d6daf3f5d.png) |
+| {{RestockMachine}}| ![image](https://user-images.githubusercontent.com/73142552/158036573-b4b3df28-5f2e-43c7-a6cc-eca787998169.png) |
+| {{Mirror}}| ![image](https://user-images.githubusercontent.com/73142552/158036596-e70a866a-aab7-42a5-abfe-052dc9b2c036.png) |
+| {{CraneGame}}| ![image](https://user-images.githubusercontent.com/73142552/158036613-efde8c3e-4e69-4381-8944-ceda9fc55e14.png) |
+
+#### Beggars
+| Markup | Icon |
+| :--: | :--: |
+| {{Beggar}}| ![image](https://user-images.githubusercontent.com/73142552/158036811-89cc90f2-7736-481e-9434-b72f3fb95745.png) |
+| {{DemonBeggar}}| ![image](https://user-images.githubusercontent.com/73142552/158036822-ad731bef-09a0-41c8-aacf-e200f28f1112.png) |
+| {{BatteryBeggar}}| ![image](https://user-images.githubusercontent.com/73142552/158036853-fcb33df9-4461-42ce-947c-2c3c5ca0950b.png) |
+| {{KeyBeggar}}| ![image](https://user-images.githubusercontent.com/73142552/158036941-4c911acb-86e6-48bb-9fb8-9ca4c94ee5fc.png) |
+| {{BombBeggar}}| ![image](https://user-images.githubusercontent.com/73142552/158036964-0aa33475-762d-46e4-8ac0-9f271246b269.png) |
+| {{RottenBeggar}}| ![image](https://user-images.githubusercontent.com/73142552/158036982-6a27401e-f487-454e-9291-d37c898736fb.png) |
+
+#### Chests
+| Markup | Icon |
+| :--: | :--: |
+| {{Chest}}| ![image](https://user-images.githubusercontent.com/73142552/158037025-8bc75dfd-0e86-4a56-bf3e-11c7359a9b70.png) |
+| {{GoldenChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037074-6799b676-8500-4b08-a6c8-21649b548d95.png) |
+| {{RedChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037086-67505b16-b368-4378-a41b-67237535c642.png) |
+| {{SpikedChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037097-a52e4cac-0881-41a8-9185-cd07e8433d23.png) |
+| {{TrapChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037110-9e3dad9a-48ad-41d9-ae00-89980abe3ba0.png) |
+| {{HolyChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037135-68fbe25b-d67d-409a-8a95-61ae1bc01b49.png) |
+| {{WoodenChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037158-f1156b1a-61e6-4e14-a4f8-0c2e3553dd39.png) |
+| {{StoneChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037167-34c96311-06c7-42ce-8bf5-0b31a8793e7a.png) |
+| {{HauntedChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037220-9d98f5db-ea49-4079-ac7e-9cf51bfcdf5a.png) |
+| {{DirtyChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037235-7cdcf8a3-4fab-424f-9641-8e2b2e622538.png) |
+| {{MegaChest}}| ![image](https://user-images.githubusercontent.com/73142552/158037252-7167b0ff-655e-4551-81d0-1bccf270e6f6.png) |
 
 #### Room & Map Icons
 | Markup | Icon |
@@ -141,25 +202,114 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 | {{ChestRoom}}| ![icon_6_8](https://user-images.githubusercontent.com/245725/98408034-de200b00-2070-11eb-9fa8-501e2beba84a.png) |
 | {{IsaacsRoom}}| ![icon_6_9](https://user-images.githubusercontent.com/245725/98408035-de200b00-2070-11eb-98f6-bc4417a0137c.png) |
 | {{BarrenRoom}}| ![icon_6_10](https://user-images.githubusercontent.com/245725/98408036-deb8a180-2070-11eb-8733-1a28db9d4ca0.png) |
+| {{UltraSecretRoom}}| ![image](https://user-images.githubusercontent.com/73142552/158037328-bc8282c7-1401-4431-9ec1-a0fd5cbedaad.png) |
+| {{Planetarium}}| ![image](https://user-images.githubusercontent.com/73142552/158037345-dc34e2c8-af13-4abb-8d0c-21bbdb546207.png) |
+| {{MirrorRoom}}| ![image](https://user-images.githubusercontent.com/73142552/158037525-3e0a6814-8c53-455b-9756-919acdec5743.png) |
+| {{MinecartRoom}}| ![image](https://user-images.githubusercontent.com/73142552/158037556-1e58cda7-6cd7-4957-95ed-721895b2ad93.png) |
+| {{LadderRoom}}| ![image](https://user-images.githubusercontent.com/73142552/158037574-a41d8242-ea82-469d-982a-5f9d53f383a4.png) |
+| {{PoopRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037354-33cb7db2-e811-498a-951a-18918929c88b.png) |
+| {{RedChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037371-1c6f04b6-638e-495b-a207-c54fedcb3404.png) |
+| {{GoldenChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037406-47ba49a4-d121-416c-9a37-86a70bef1ec4.png) |
+| {{ChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037422-41785d30-adf9-40ea-927d-6d7e901d5e72.png) |
+| {{StoneChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037444-3605f6b4-6e04-4b22-9416-ecbae093687c.png) |
+| {{SpikedChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037601-f8789974-e511-4cc1-a498-ecc84377971b.png) |
+| {{HolyChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037471-20c8074b-cd38-4ec6-8e17-b5dd1aafd413.png) |
+| {{WoodenChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037490-3eb1545d-7300-4bcc-95a1-e2f71601ddb9.png) |
+| {{MegaChestRoomIcon}}| ![image](https://user-images.githubusercontent.com/73142552/158037503-9c79c138-7434-4611-b169-ebae3642fd84.png) |
+
+#### Stats
+| Markup | Icon | Markup | Icon | Markup | Icon |
+| :--: | :--: | :--: | :--: | :--: | :--: |
+| {{Damage}} | ![image](https://user-images.githubusercontent.com/73142552/158037884-6e12036f-846e-4a13-b698-6637875d856e.png) | {{DamageSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041578-e4ab104e-00ae-47f3-a161-eef0622e328a.png) | {{DamageAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041365-e2766620-3349-4f44-93df-429ba16106bc.png) |
+| {{Speed}} | ![image](https://user-images.githubusercontent.com/73142552/158037900-221a582a-72aa-4752-9f8f-32314774ccc4.png) | {{SpeedSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041586-779b7d75-7bd4-4b40-ac3e-1419ebda6f32.png) | {{SpeedAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041397-d341cc92-81cb-493b-a269-ff5295123e13.png) |
+| {{Tears}} | ![image](https://user-images.githubusercontent.com/73142552/158037916-006ec9a1-6ea6-49b5-8c65-89b4e0133738.png) | {{TearsSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041593-0cab5624-862f-48f1-ad23-4faa4b068dbc.png) | {{TearsAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041407-b150b5e1-f9ed-49e4-ae9b-a3a7c22ef9df.png) |
+| {{Range}} | ![image](https://user-images.githubusercontent.com/73142552/158037948-5b3cc511-fcf4-46a6-a6c5-4d1cd8ff66bf.png) | {{RangeSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041606-d40edc01-a974-4105-8073-7b0e02a0cc62.png) | {{RangeAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041422-bdab63cf-2b52-42fa-b97d-395b7529d926.png) |
+| {{Shotspeed}} | ![image](https://user-images.githubusercontent.com/73142552/158038241-822b9499-28da-478a-8bd7-545962c385d4.png) | {{ShotspeedSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041614-bcb1d4dc-0493-4005-a272-2cab5c94b300.png) | {{ShotspeedAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041427-f78171df-c674-4e9e-b929-4d11e4345c7d.png) |
+| {{Luck}} | ![image](https://user-images.githubusercontent.com/73142552/158037994-723407d2-5e89-4c8e-b06c-4aaca7a7aa95.png) | {{LuckSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041629-6ced98fe-7565-47a3-96b2-bc3c44c8c873.png) | {{LuckAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041472-107c8164-c589-4ad3-9b31-032fd02bd05e.png) |
+| {{AngelChance}} | ![image](https://user-images.githubusercontent.com/73142552/158038011-d6e87c4d-4b50-4aad-a648-78daaaf5cfc3.png) | {{AngelChanceSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041640-983504c0-ac80-44eb-9468-6d439e96be57.png) | {{AngelChanceAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041476-4b745a8f-355c-43bc-8b63-1037142c0329.png) |
+| {{DevilChance}} | ![image](https://user-images.githubusercontent.com/73142552/158038027-f79ed797-1883-49bf-92a6-f57c8e06437e.png) | {{DevilChanceSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041648-9f7c587e-b314-41f0-83bb-92b213f13c19.png) | {{DevilChanceAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041482-a470af0b-836e-4a4d-aab4-304df8f9c15c.png) |
+| {{AngelDevilChance}} | ![image](https://user-images.githubusercontent.com/73142552/158038054-6c36aa8b-b54b-4b1e-9e46-d9c4e9340f05.png) | {{AngelDevilChanceSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041663-0e39ebc9-623c-4f36-9a16-080ac5650710.png) | None | X |
+| {{PlanetariumChance}} | ![image](https://user-images.githubusercontent.com/73142552/158038134-c17b19b3-ed51-475d-99d0-585cbd89c105.png) | {{PlanetariumChanceSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041668-6f82b285-eeee-4493-a493-f00ee424844b.png) | None | X |
+| {{TreasureRoomChance}} | ![image](https://user-images.githubusercontent.com/73142552/158038143-130e0f0e-6c6a-4eb3-be14-707ff871b801.png) | {{TreasureRoomChanceSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041676-1524afb5-2b07-49e9-a2fe-35a0540175bf.png) | None | X |
+| {{Tearsize}} | ![image](https://user-images.githubusercontent.com/73142552/158038223-0d9276f2-9d7b-4dc8-bfda-e9a35f382a96.png) | {{TearsizeSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158041681-0687f180-2d5c-4717-847d-4ac0d993e18b.png) | {{TearsizeAB}} | ![image](https://user-images.githubusercontent.com/73142552/158041495-0cbd1463-a41f-40f2-b314-6dc424722583.png) |
+
+
+#### Status effects
+| Markup | Icon |
+| :--: | :--: |
+| {{DeathMark}} | ![image](https://user-images.githubusercontent.com/73142552/158041848-639432f2-942f-4f15-a667-d6ea771fae5f.png) |
+| {{Magnetize}} | ![image](https://user-images.githubusercontent.com/73142552/158041796-8a4582dd-2934-4e17-98e6-3fbeb485bc94.png) |
+| {{Slow}} | ![image](https://user-images.githubusercontent.com/73142552/158041787-40b17ccb-8a13-428a-95d0-53c019fe2543.png) |
+| {{Confusion}} | ![image](https://user-images.githubusercontent.com/73142552/158041851-400b4ac9-ff78-4f01-817a-c6b260734bb0.png) |
+| {{Crown}} | ![image](https://user-images.githubusercontent.com/73142552/158041768-9a68dccd-9cb4-447b-a85e-a59f5ffdb612.png) |
+| {{Burning}} | ![image](https://user-images.githubusercontent.com/73142552/158041763-0034fa96-f90b-488d-bf08-48af38efdada.png) |
+| {{BrimstoneCurse}} | ![image](https://user-images.githubusercontent.com/73142552/158041803-00e6ade6-ec28-4f39-bed5-6861eaeea917.png) |
+| {{BleedingOut}} | ![image](https://user-images.githubusercontent.com/73142552/158041818-bb2553f8-b79f-46d6-ac93-3d2aba9af680.png) |
+| {{Bait}} | ![image](https://user-images.githubusercontent.com/73142552/158041826-93d1d089-0464-45f6-ad7a-ddf95fbb57e6.png) |
+| {{Charm}} | ![image](https://user-images.githubusercontent.com/73142552/158041753-2d5ce2c9-1462-42d5-a475-83241380c9e4.png) |
+| {{Fear}} | ![image](https://user-images.githubusercontent.com/73142552/158041780-df718997-f122-4cee-ac10-e1562be3c43e.png) |
+| {{Weakness}} | ![image](https://user-images.githubusercontent.com/73142552/158041835-050c6fb1-d09c-47cb-825f-e4053ea4dfef.png) |
+| {{Freezing}} | ![image](https://user-images.githubusercontent.com/73142552/158041862-30c0a232-c559-48cb-bd93-410edef52cad.png) |
+| {{Poison}} | ![image](https://user-images.githubusercontent.com/73142552/158041783-f99be6b8-9436-432f-bbef-1cdd789b2e7a.png) |
+
+#### Curses
+| Markup | Icon | Markup | Icon |
+| :--: | :--: | :--: | :--: |
+| {{CurseDarkness}} | ![image](https://user-images.githubusercontent.com/73142552/158042088-7b22e0aa-e28d-407b-a4c1-b73ac01f4183.png) | {{CurseDarknessSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042336-00d6a06b-118f-45b4-8bc9-e364f8fd7359.png) |
+| {{CurseLabyrinth}} | ![image](https://user-images.githubusercontent.com/73142552/158042094-d3e91cd8-2bdd-4731-8946-daf1ffa6c50b.png) | {{CurseLabyrinthSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042346-6dd59f52-b281-4b71-9f94-e417d6976044.png) |
+| {{CurseLost}} | ![image](https://user-images.githubusercontent.com/73142552/158042099-f7a71326-f0fc-438a-b21c-cb8df1603457.png) | {{CurseLostSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042354-00bce6f6-023f-4574-9e12-15ad8f2544e8.png) |
+| {{CurseUnknown}} | ![image](https://user-images.githubusercontent.com/73142552/158042115-75cc0644-fac2-4712-a535-78c26d6d94e7.png) | {{CurseUnknownSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042361-b4fe87ee-24c7-4aa3-a2ae-a9bb4c4a1f99.png) |
+| {{CurseCursed}} | ![image](https://user-images.githubusercontent.com/73142552/158042300-fa592d33-45c6-4ed5-b337-65b3560c4d11.png) | {{CurseCursedSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042368-963d752c-81c7-4f97-aefa-f4a8571211b5.png) |
+| {{CurseMaze}} | ![image](https://user-images.githubusercontent.com/73142552/158042308-6b068bb7-5a16-4afa-a40e-8f276c110707.png) | {{CurseMazeSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042374-083ee47d-3255-4c06-8041-88afe0255baa.png) |
+| {{CurseBlind}} | ![image](https://user-images.githubusercontent.com/73142552/158042317-0420bc61-b6c8-47fd-b51d-1e5ed34906d3.png) | {{CurseBlindSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042381-930ded30-3ccc-40d8-aeda-b561bc07373f.png) |
+| {{CurseGiant}} | ![image](https://user-images.githubusercontent.com/73142552/158042328-742791de-7e8c-48d6-aa01-7440d48f62b2.png) | {{CurseGiantSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042389-862de614-ff05-4660-a4df-05762ede1196.png) |
+
+#### Major bosses
+| Markup | Icon | Markup | Icon |
+| :--: | :--: | :--: | :--: |
+| {{MomBoss}} | ![image](https://user-images.githubusercontent.com/73142552/158042465-97156895-9d5a-4191-af21-a9e38e367d03.png) | {{MomBossSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042542-51c04f5e-c811-47a0-ba8c-ee5d09499fab.png) |
+| {{MomsHeart}} | ![image](https://user-images.githubusercontent.com/73142552/158042471-6e48a828-5de0-4f64-b23a-d57d4ae24887.png) | {{MomsHeartSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042547-3780dbc2-ce62-42ef-a4c0-076fb59e7f26.png) |
+| {{Satan}} | ![image](https://user-images.githubusercontent.com/73142552/158042479-a7b5d893-fdc3-4817-bd50-4ec88b45e932.png) | {{SatanSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042650-c5ec5d4c-0dfe-45a5-b38a-fc57d9b1de24.png) |
+| {{Isaac}} | ![image](https://user-images.githubusercontent.com/73142552/158042488-bf1a6589-fc82-4424-98c2-40cad56c69b0.png) | {{IsaacSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042562-899c36c0-6687-428e-9fd0-58916609a2c1.png) |
+| {{Delirium}} | ![image](https://user-images.githubusercontent.com/73142552/158042492-d450b8c2-4b8b-4610-9591-146cfecba394.png) | {{DeliriumSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042604-53b7ac71-9d14-4c70-849a-75aa5d0c0223.png) |
+| {{Hush}} | ![image](https://user-images.githubusercontent.com/73142552/158042507-500a6e0d-0be9-4d1a-b29c-f35505c23910.png) | {{HushSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042657-2b966e11-6283-4277-ad3a-a9b16cc9ea76.png) |
+| {{Mother}} | ![image](https://user-images.githubusercontent.com/73142552/158042500-0e5ad20f-0568-4734-9f75-6659e0c6aae2.png) | {{MotherSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042634-1e3751fe-391b-443d-bc91-206e0d4b34e0.png) |
+| {{BlueBaby}} | ![image](https://user-images.githubusercontent.com/73142552/158042513-b98ba847-9847-4c1c-a90a-82d933e3244a.png) | {{BlueBabySmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042594-7096d3e8-6fe8-4220-a2ee-2be6cedc2efd.png) |
+| {{TheLamb}} | ![image](https://user-images.githubusercontent.com/73142552/158042522-41954890-dc0e-4417-880b-306556c5bd00.png) | {{TheLambSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042615-ae2040ec-bf97-4258-8eb9-fb139c8eafe9.png) |
+| {{MegaSatan}} | ![image](https://user-images.githubusercontent.com/73142552/158042531-c4590e0e-6754-4a76-9aa8-834818ef3e48.png) | {{MegaSatanSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042642-315b6c50-db39-47e3-81b0-f253056a9f02.png) |
+
+#### Miscellaneous icons
+| Markup | Icon | Markup | Icon |
+| :--: | :--: | :--: | :--: |
+| {{Timer}} | ![image](https://user-images.githubusercontent.com/73142552/158042777-e65631f3-4797-44e6-afa9-9789ad60d8ad.png) | {{TimerSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042832-25190562-1080-4f26-9ad7-66a54045dc0c.png) |
+| {{HardMode}} | ![image](https://user-images.githubusercontent.com/73142552/158042782-8f845187-2d20-4f74-9dcc-f64e3c86ae3e.png) | {{HardModeSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042843-ceef13b2-c1e8-4865-80a0-59c978d6d8ce.png) |
+| {{GreedMode}} | ![image](https://user-images.githubusercontent.com/73142552/158042790-6b1618f1-831b-4803-a9d7-f345b4f7a5ce.png) | {{GreedModeSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042851-d67074b3-3925-4eb4-97c4-3d0ad62181db.png) |
+| {{GreedierMode}} | ![image](https://user-images.githubusercontent.com/73142552/158042797-43debff0-ac12-42b7-ab2d-83fc5dfde7bd.png) | {{GreedierModeSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042857-b58b0898-0f6d-414f-8bc4-d80c2028d17d.png) |
+| {{AchievementLocked}} | ![image](https://user-images.githubusercontent.com/73142552/158042801-c8330b89-552b-49f5-95c7-c602d153ffe4.png) | {{AchievementLockedSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042863-4a35805c-55fb-4f53-a22d-d5826c8c6a88.png) |
+| {{VictoryLap}} | ![image](https://user-images.githubusercontent.com/73142552/158042811-06532d74-957e-4a3b-b304-d2cc62df309e.png) | {{VictoryLapSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042877-88961fde-3ce5-41e5-ba4f-9b0461556f41.png) |
+| {{DailyRun}} | ![image](https://user-images.githubusercontent.com/73142552/158042818-2a8c57ef-1b09-496a-9e13-552bd1f52d6d.png) | {{DailyRunSmall}} | ![image](https://user-images.githubusercontent.com/73142552/158042881-fe80b23a-131b-4703-81c7-5ccbde1280e3.png) |
+| {{DonationMachineJam}} | ![image](https://user-images.githubusercontent.com/73142552/158042825-bd9f13c5-5fea-459e-8ab2-8232cf2a5126.png) | {{Trophy}} | ![image](https://user-images.githubusercontent.com/73142552/158042891-2ff32726-7881-42b5-806a-d6dbeb18d01b.png) |
 
 #### Transformation Icons
 Any Icon can be used as a Transformation icon. See more details on that topic in the "Add transformations" topic
 | Markup | Icon |
 | :--: | :--: |
-| {{CustomTransformation}}| ![transform_4_1](https://user-images.githubusercontent.com/245725/98424410-f05e7100-2091-11eb-8a6c-c86e628d84f9.png) |
-| {{Guppy}}| ![transform_2_0](https://user-images.githubusercontent.com/245725/98424403-ee94ad80-2091-11eb-8d98-791b8019b194.png) |
-| {{LordoftheFlies}}| ![transform_0_1](https://user-images.githubusercontent.com/245725/98424400-ed638080-2091-11eb-8e28-04ff80b78123.png) |
-| {{FunGuy}}| ![transform_2_1](https://user-images.githubusercontent.com/245725/98424405-ef2d4400-2091-11eb-8e4b-0877e52121af.png) |
-| {{Seraphim}}| ![transform_0_2](https://user-images.githubusercontent.com/245725/98424402-ee94ad80-2091-11eb-9a45-907b18777749.png) |
-| {{Bob}}| ![transform_3_1](https://user-images.githubusercontent.com/245725/98424408-efc5da80-2091-11eb-9671-7d819144c141.png) |
-| {{Spun}}| ![transform2_1_2](https://user-images.githubusercontent.com/245725/98424415-f0f70780-2091-11eb-9a9d-184ea32a4fa4.png) |
-| {{Mom}}| ![transform_3_0](https://user-images.githubusercontent.com/245725/98424406-ef2d4400-2091-11eb-83c7-e952935c2633.png) |
-| {{Conjoined}}| ![transform2_1_0](https://user-images.githubusercontent.com/245725/98424411-f05e7100-2091-11eb-9228-eaac3dc88862.png) |
-| {{Leviathan}}| ![transform2_1_1](https://user-images.githubusercontent.com/245725/98424413-f05e7100-2091-11eb-9eed-bfd9b45e2f72.png) |
-| {{OhCrap}}| ![transform2_2_2](https://user-images.githubusercontent.com/245725/98424416-f0f70780-2091-11eb-91e4-64aa33abf70e.png) |
-| {{Bookworm}}| ![transform_4_0](https://user-images.githubusercontent.com/245725/98424409-efc5da80-2091-11eb-8ba4-cce444496ace.png) |
-| {{SpiderBaby}}| ![transform2_3_2](https://user-images.githubusercontent.com/245725/98424418-f18f9e00-2091-11eb-93f9-b6f644d49d7b.png) |
-| {{SuperBum}}| ![transform_0_0](https://user-images.githubusercontent.com/245725/98424420-f18f9e00-2091-11eb-90e8-c7c7f4b702ff.png) |
+| {{CustomTransformation}}| ![image](https://user-images.githubusercontent.com/73142552/158042982-7042f55f-7989-4284-9e59-7fd8c1e25d59.png) |
+| {{Guppy}}| ![image](https://user-images.githubusercontent.com/73142552/158042991-79fed7bf-a6cd-45ac-a917-b246612b56a4.png) |
+| {{LordoftheFlies}}| ![image](https://user-images.githubusercontent.com/73142552/158043002-7bd13eef-7727-415c-9bc1-f8b16ff6207f.png) |
+| {{FunGuy}}| ![image](https://user-images.githubusercontent.com/73142552/158043016-f9b1861a-b68f-4ae1-913c-da114422878d.png) |
+| {{Seraphim}}| ![image](https://user-images.githubusercontent.com/73142552/158043025-b26232f8-f1ef-45ab-aa8b-681bac680c2e.png) |
+| {{Bob}}| ![image](https://user-images.githubusercontent.com/73142552/158043033-edee0585-7b6c-4cab-b72d-4cf53920a3be.png) |
+| {{Spun}}| ![image](https://user-images.githubusercontent.com/73142552/158043038-317c644a-9d20-4d53-b20d-87cda08755e2.png) |
+| {{Mom}}| ![image](https://user-images.githubusercontent.com/73142552/158043046-a9e906f0-2ba1-451b-bb4d-7f2da927d5db.png) |
+| {{Conjoined}}| ![image](https://user-images.githubusercontent.com/73142552/158043058-5e0b2af7-cc2f-4843-bfc1-d249de2c8699.png) |
+| {{Leviathan}}| ![image](https://user-images.githubusercontent.com/73142552/158043067-2a2c8a40-b522-4a39-8731-99f03f425bd1.png) |
+| {{OhCrap}}| ![image](https://user-images.githubusercontent.com/73142552/158043072-18f43b79-9fbb-476c-9419-74df6e9dbbed.png) |
+| {{Bookworm}}| ![image](https://user-images.githubusercontent.com/73142552/158043078-b0339ab3-703e-4156-ac7d-2739e8bb84bb.png) |
+| {{SpiderBaby}}| ![image](https://user-images.githubusercontent.com/73142552/158043088-44e893e3-87cb-4206-a8ae-ad93f76e7242.png) |
+| {{SuperBum}}| ![image](https://user-images.githubusercontent.com/73142552/158043102-c742ca44-5280-4cb4-99da-428989dcd3ca.png) |
+| {{Stompy}}| ![image](https://user-images.githubusercontent.com/73142552/158043114-93f94878-18e1-44b6-9f6e-3720ad330fdd.png) |
+| {{Adult}}| ![image](https://user-images.githubusercontent.com/73142552/158043174-3545405d-c9a3-404d-a2e6-f17a167aa4b4.png) |
 
 #### Room shape Icons
 | Markup | Icon |
