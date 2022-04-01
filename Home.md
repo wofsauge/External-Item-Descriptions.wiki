@@ -17,6 +17,7 @@ Tutorials:
 * [Add Markup (Icons, Colors, Shortcuts)](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Markup)
 * [Adding Pill colors and Card front icons](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Pillcolor--and-Cardfront--Icons)
 * [Adding a Birthright](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-a-Birthright)
+* [Modify descriptions](https://github.com/wofsauge/External-Item-Descriptions/wiki/Description-Modifiers)
 * [Editing Mod Indicator](https://github.com/wofsauge/External-Item-Descriptions/wiki/Edit-your-Mod-Indicator-and-Icon)
 
 Information:
