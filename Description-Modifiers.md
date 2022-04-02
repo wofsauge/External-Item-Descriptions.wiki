@@ -18,6 +18,8 @@ Each modifier function receives the currently handled Description Object as a pa
 * **Description**: Unformatted but translated EID description. Example for Sad Onion: `"↑ +0.7 Tears up"` or `↑ +0.7射速"` when chinese language is active
 * **Transformation**: EID Transformation information object.
 * **ModName**: Name of the mod this item comes from. Can be nil!
+* **Quality**: Quality of the displayed object. Number between 0 and 4. Set to nil to remove it. 
+* **Icon**: Object icon displayed in the top left of the description. Set to nil to not display it. Format like any EID icon: `{Animationname, Frame, Width, Height, LeftOffset [Default: -1], TopOffset [Default: 0], SpriteObject [Default: EID.InlineIconSprite]}`
 * **Entity**: Entity Object which currently is described.
 
 ## Example
