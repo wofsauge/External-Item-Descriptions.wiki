@@ -149,7 +149,7 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 | {{Slotmachine}}| ![icon_6_3](https://user-images.githubusercontent.com/245725/98408028-dc564780-2070-11eb-81d0-818b61840e93.png) |
 | {{BloodDonationMachine}}| ![icon_6_4](https://user-images.githubusercontent.com/73142552/158036225-07ab8d03-9977-43a1-8c73-b552ceb059bf.png) |
 | {{FortuneTeller}}| ![FortuneTeller](https://user-images.githubusercontent.com/73142552/158036390-2290f3a4-a8f6-4799-bc62-c4c655b4347c.png) |
-| {{Confessionnal}}| ![image](https://user-images.githubusercontent.com/73142552/158036420-5a77d38e-37e1-44b2-a186-97a6ae81ba03.png) |
+| {{Confessional}}| ![image](https://user-images.githubusercontent.com/73142552/158036420-5a77d38e-37e1-44b2-a186-97a6ae81ba03.png) |
 | {{DonationMachine}}| ![image](https://user-images.githubusercontent.com/73142552/158036437-f1360732-346d-45e3-adf2-ed9d6daf3f5d.png) |
 | {{RestockMachine}}| ![image](https://user-images.githubusercontent.com/73142552/158036573-b4b3df28-5f2e-43c7-a6cc-eca787998169.png) |
 | {{Mirror}}| ![image](https://user-images.githubusercontent.com/73142552/158036596-e70a866a-aab7-42a5-abfe-052dc9b2c036.png) |
