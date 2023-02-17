@@ -1,7 +1,11 @@
 Welcome to the External Item Descriptions wiki!
 
 ***
+## User tutorials
+- [Install the mod](https://github.com/wofsauge/External-Item-Descriptions/wiki/How-to-install-the-mod)
+- [Edit the configuration](https://github.com/wofsauge/External-Item-Descriptions/wiki/Edit-the-configuration-manually)
 
+***
 This wiki contains a lot of useful examples and guides that can help you use this mod in an optimal way.
 
 **Further examples** can be found in the `eid_debugging.lua` file, which contains working examples for a lot of features.
