@@ -1,3 +1,7 @@
+## Trouble shooting
+If you still encounter issues with the installation process, please try to fix common issues using the [Interactive FAQ](https://wofsauge.github.io/IsaacDocs/rep/faq/interactive_FAQ.html).
+
+# Installation guides
 ## Steam (AB+ or Repentance)
 1. Open the Steam Workshop page of the mod: https://steamcommunity.com/sharedfiles/filedetails/?id=836319872
 2. Press the green "Subscribe" button
