@@ -28,5 +28,6 @@ Rebirth and Afterbirth have no modding API, which prevents us from executing cod
     - Afterbirth (first DLC): [ModdingOfIsaac.com](https://moddingofisaac.com/mod/1079/external-item-descriptions) - [MediaFire mirror](https://www.mediafire.com/file/guxc33u2x252aux/external-item-descriptions_-_Afterbirth_3.7.zip/file)
 2. Extract the .zip file
 3. put the content from the .zip file into the "resources" folder of the game, so that, for example, the "gfx" folder is directly inside the resources folder
+
 ![image](https://user-images.githubusercontent.com/245725/224491038-16ea72db-868f-4db4-b839-ac427f30ec5e.png)
 
