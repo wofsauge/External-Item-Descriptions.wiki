@@ -18,3 +18,15 @@ If you still encounter issues with the installation process, please try to fix c
 4. Start the game
 
 ![unknown](https://user-images.githubusercontent.com/245725/219802422-2b3719ba-c587-4812-99a0-b6ea8b34054b.png)
+
+## Rebirth & Afterbirth
+Rebirth and Afterbirth have no modding API, which prevents us from executing code inside the game. Therefore these game versions use a special version of the mod that works by replacing game assets.
+
+ https://www.mediafire.com/download/allrnsejnuwi1lu/External_Item_Descriptions_-_Rebirth.zip
+1. Download the version you need:
+    - Rebirth (no DLCs): [MediaFire](https://www.mediafire.com/download/allrnsejnuwi1lu/External_Item_Descriptions_-_Rebirth.zip)
+    - Afterbirth (first DLC): [ModdingOfIsaac.com](https://moddingofisaac.com/mod/1079/external-item-descriptions) - [MediaFire mirror](https://www.mediafire.com/file/guxc33u2x252aux/external-item-descriptions_-_Afterbirth_3.7.zip/file)
+2. Extract the .zip file
+3. put the content from the .zip file into the "resources" folder of the game, so that, for example, the "gfx" folder is directly inside the resources folder
+![image](https://user-images.githubusercontent.com/245725/224491038-16ea72db-868f-4db4-b839-ac427f30ec5e.png)
+
