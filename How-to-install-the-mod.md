@@ -29,6 +29,7 @@ Rebirth and Afterbirth have no modding API, which prevents us from executing cod
 2. Extract the .zip file
 3. put the content from the .zip file into the "resources" folder of the game, so that, for example, the "gfx" folder is directly inside the resources folder
 
-![image](https://user-images.githubusercontent.com/245725/224491189-99c2180c-1a0f-4510-a320-7b10f34e627c.png)
+![image](https://user-images.githubusercontent.com/245725/224491224-aa3a751b-e2c8-4c23-b7ab-d1e42349aa88.png)
+
 
 
