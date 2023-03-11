@@ -22,7 +22,6 @@ If you still encounter issues with the installation process, please try to fix c
 ## Rebirth & Afterbirth
 Rebirth and Afterbirth have no modding API, which prevents us from executing code inside the game. Therefore these game versions use a special version of the mod that works by replacing game assets.
 
- https://www.mediafire.com/download/allrnsejnuwi1lu/External_Item_Descriptions_-_Rebirth.zip
 1. Download the version you need:
     - Rebirth (no DLCs): [MediaFire](https://www.mediafire.com/download/allrnsejnuwi1lu/External_Item_Descriptions_-_Rebirth.zip)
     - Afterbirth (first DLC): [ModdingOfIsaac.com](https://moddingofisaac.com/mod/1079/external-item-descriptions) - [MediaFire mirror](https://www.mediafire.com/file/guxc33u2x252aux/external-item-descriptions_-_Afterbirth_3.7.zip/file)
