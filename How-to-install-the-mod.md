@@ -11,8 +11,8 @@ If you still encounter issues with the installation process, please try to fix c
 1. Download the most recent version of the mod: https://github.com/wofsauge/External-Item-Descriptions/releases
 2. Extract the content of the "external.item.descriptions.zip" file
 3. Put the folder "external item descriptions" into your mods folder like this:
-   Repentance: ..\steamapps\common\The Binding of Isaac Rebirth\mods\external item descriptions\
-   Afterbirth+: ..\Documents\My Games\Binding of Isaac Afterbirth+ Mods\external item descriptions\
+   - Repentance: ..\steamapps\common\The Binding of Isaac Rebirth\mods\external item descriptions\
+   - Afterbirth+: ..\Documents\My Games\Binding of Isaac Afterbirth+ Mods\external item descriptions\
 
    The folder should now look like shown on the screenshot
 4. Start the game
