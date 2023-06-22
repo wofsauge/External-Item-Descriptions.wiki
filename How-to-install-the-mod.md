@@ -33,6 +33,7 @@ Rebirth and Afterbirth have no modding API, which prevents us from executing cod
 
 ## iOS (Rebirth)
 **Credits to syfex for documenting**
+
 The iOS version currently uses Rebirth, which has no modding API and therefore does not support LUA mods. nontheless you can mod this version by the Resource modding method:
 
 1. Download the Rebirth version (no DLCs) of the mod: [MediaFire](https://www.mediafire.com/download/allrnsejnuwi1lu/External_Item_Descriptions_-_Rebirth.zip)
