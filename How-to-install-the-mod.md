@@ -31,4 +31,14 @@ Rebirth and Afterbirth have no modding API, which prevents us from executing cod
 ![image](https://user-images.githubusercontent.com/245725/224491224-aa3a751b-e2c8-4c23-b7ab-d1e42349aa88.png)
 
 
+## iOS (Rebirth)
+**Credits to syfex for documenting**
+The iOS version currently uses Rebirth, which has no modding API and therefore does not support LUA mods. nontheless you can mod this version by the Resource modding method:
+
+1. Download the Rebirth version (no DLCs) of the mod: [MediaFire](https://www.mediafire.com/download/allrnsejnuwi1lu/External_Item_Descriptions_-_Rebirth.zip)
+2. Optain the .ipa file of the game and extract it with WinRar or 7-Zip
+3. Navigate into /payload/data/resources
+4. Put the content from the mod's .zip file into the "resources" folder of the game, so that, for example, the "gfx" folder is directly inside the resources folder
+5. Install the modified .ipa file with sideloadly and your done
+
 
