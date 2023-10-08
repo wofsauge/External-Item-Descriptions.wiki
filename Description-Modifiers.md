@@ -21,6 +21,7 @@ Each modifier function receives the currently handled Description Object as a pa
 * **Quality**: Quality of the displayed object. Number between 0 and 4. Set to nil to remove it. 
 * **Icon**: Object icon displayed in the top left of the description. Set to nil to not display it. Format like any EID icon: `{Animationname, Frame, Width, Height, LeftOffset [Default: -1], TopOffset [Default: 0], SpriteObject [Default: EID.InlineIconSprite]}`
 * **Entity**: Entity Object which currently is described.
+* **ShowWhenUnidentified**: Allows description modifiers to be shown when the pill is still unidentified
 
 ## Example
 ```lua
