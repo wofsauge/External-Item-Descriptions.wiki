@@ -363,7 +363,7 @@ Player Icons are defined by `{{Player[PlayerType]}}`
 | {{ItemPoolLibrary}} | ![row-1-column-7](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/902447c5-f375-4301-9fa1-551d93e0a536) |
 | {{ItemPoolShellGame}} | ![row-1-column-8](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/9f0b8387-7e91-47e7-beef-df906869cf18) |
 | {{ItemPoolGoldenChest}} | ![row-2-column-1](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/3e6b94b0-aa79-4906-b0c9-ffe2b6b01ba6) |
-| {{ItemPoolRedChest}}| |
+| {{ItemPoolRedChest}}|  |
 | {{ItemPoolBeggar}} | ![row-2-column-3](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/89ac4d09-e071-49e2-989b-72df2858b7bd) |
 | {{ItemPoolDemonBeggar}} | ![row-2-column-4](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/c1a27633-3338-42f0-b7a2-bb097c4cd5d2) |
 | {{ItemPoolCurse}} | ![row-2-column-5](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/a34364e3-abe2-40c8-a1d0-a2baee78fe7a) |
