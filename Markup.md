@@ -349,3 +349,39 @@ Player Icons are defined by `{{Player[PlayerType]}}`
 | {{Player18}}| ![row-3-column-4](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/be8a7aec-6eaf-4089-8be4-45e65e3263c3) | {{Player36}} | ![row-7-column-4](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/2ad47380-c8c0-4d62-b6a1-7005c1c52fdf) | | |
 | {{Player19}}| ![row-3-column-5](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/603e19a0-af00-42ed-b611-8356c03b1ec4) | {{Player37}} | ![row-7-column-5](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/de475a70-830b-4898-bc1a-098864329002) | | | |
 | {{Player20}}| ![row-3-column-6](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/6f71875f-6807-4931-bfad-7ae7568636b2) | {{Player39}} | ![row-7-column-6](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/cd80425d-b503-4ca9-bb23-162c2164d354) | |  |
+
+
+#### Itempools
+| Markup | Icon |
+| :--: | :--: |
+| {{ItemPoolTreasure}} | ![row-1-column-1](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/02f59cb0-d1e8-4bbc-81c2-c5fcea503676) |
+| {{ItemPoolShop}} | ![row-1-column-2](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/9c78bdd8-e768-4ccb-a901-d29f879ccd8f) |
+| {{ItemPoolBoss}} | ![row-1-column-3](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/ecfd5d71-3c98-416a-85cb-3ae3f75b6bc2) |
+| {{ItemPoolDevil}} | ![row-1-column-4](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/d69fa636-9d0b-498a-a234-24500cb39690) |
+| {{ItemPoolAngel}} | ![row-1-column-5](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/8c035620-1e09-4dcd-a306-51f37ed858a3) |
+| {{ItemPoolSecret}} | ![row-1-column-6](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/b59ef1d1-479c-4f4a-b8ae-9197eba3390c) |
+| {{ItemPoolLibrary}} | ![row-1-column-7](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/902447c5-f375-4301-9fa1-551d93e0a536) |
+| {{ItemPoolShellGame}} | ![row-1-column-8](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/9f0b8387-7e91-47e7-beef-df906869cf18) |
+| {{ItemPoolGoldenChest}} | ![row-2-column-1](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/3e6b94b0-aa79-4906-b0c9-ffe2b6b01ba6) |
+| {{ItemPoolRedChest}}| |
+| {{ItemPoolBeggar}} | ![row-2-column-3](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/89ac4d09-e071-49e2-989b-72df2858b7bd) |
+| {{ItemPoolDemonBeggar}} | ![row-2-column-4](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/c1a27633-3338-42f0-b7a2-bb097c4cd5d2) |
+| {{ItemPoolCurse}} | ![row-2-column-5](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/a34364e3-abe2-40c8-a1d0-a2baee78fe7a) |
+| {{ItemPoolKeyMaster}} | ![row-2-column-6](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/6f06ff7c-6448-47e7-b8a7-6b5834df84d0) |
+| {{ItemPoolBombBum}} | ![row-2-column-7](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/98c80b79-608b-48e3-9c7d-cd24605bcd00) |
+| {{ItemPoolMomsChest}} | ![row-2-column-8](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/8c88da70-e8be-4192-8d59-800bf0c4b59f) |
+| {{ItemPoolGreedTreasure}} | ![row-3-column-1](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/72ef5710-d1bc-4544-98ef-3331a1bb8f67) |
+| {{ItemPoolGreedShop}} | ![row-3-column-2](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/75d6cc09-adba-4347-9aaa-fdefaf69fe7a) |
+| {{ItemPoolGreedBoss}} | ![row-3-column-3](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/d80dbae9-8790-4b7f-aa80-3911b2d57be9) |
+| {{ItemPoolGreedDevil}} | ![row-3-column-4](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/2c5ceb2d-4974-40dc-a73b-bade8095adf8) |
+| {{ItemPoolGreedAngel}} | ![row-3-column-5](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/64ea2863-9ab6-4d69-8d41-1d7ee58e2d97) |
+| {{ItemPoolGreedCurse}} | ![row-3-column-6](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/67ea91da-4439-4207-b28e-2e2f45143d85) |
+| {{ItemPoolGreedSecret}} | ![row-3-column-7](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/21f75559-b2c2-4b3f-80c6-75282156bfcd) |
+| {{ItemPoolCraneGame}} | ![row-3-column-8](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/d7227e33-7146-4338-9329-a9b941903d56) |
+| {{ItemPoolUltraSecret}} | ![row-4-column-1](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/3c8d7941-264a-4a07-8dc1-52114e3543eb) |
+| {{ItemPoolBatteryBum}} | ![row-4-column-2](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/428f4947-e4ba-490e-b7ed-2010c4ab9b9f) |
+| {{ItemPoolPlanetarium}} | ![row-4-column-3](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/92c28eeb-3ba3-4ceb-8fd6-b81984e39604) |
+| {{ItemPoolOldChest}} | ![row-4-column-4](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/1f2b0558-364f-4c16-b58f-c360e7986bfd) |
+| {{ItemPoolBabyShop}} | ![row-4-column-5](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/cef543e3-9c9d-4e02-b256-aa1ba7f61b3f) |
+| {{ItemPoolWoodenChest}} | ![row-4-column-6](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/397f9cd6-a50f-4d5f-93ed-486f3a55bd10) |
+| {{ItemPoolRottenBeggar}} | ![row-4-column-7](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/53609ef6-ff7a-4f30-b4f3-6d5adaaecf2d) |
