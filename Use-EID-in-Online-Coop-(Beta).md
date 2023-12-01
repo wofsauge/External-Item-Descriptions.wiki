@@ -1,6 +1,6 @@
 The new online Coop mode does currently not allow you to use it with mods, because those can cause desyncs easily. However, since EID is a visual mod that doesnt alter vanilla gameplay, it is possible to be used in online coop games.
 
-### We do not guarantee that using EID in online coop is completely save. Use at own risk!
+### We do not guarantee that EID in online coop is completely save. Use at own risk!
 
 
 ***
