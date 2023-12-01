@@ -7,7 +7,9 @@ The new online Coop mode does currently not allow you to use it with mods, becau
 
 
 ## How to install
-1. Download this modified version of EID: [EID Online Coop Version.zip](https://github.com/wofsauge/External-Item-Descriptions/files/13532554/EID.Online.Coop.Version.zip)
+1. Download this modified version of EID: 
+[EID Online Coop Version_4.63.zip](https://github.com/wofsauge/External-Item-Descriptions/files/13532572/EID.Online.Coop.Version_4.63.zip)
+
 2. Extract the files and put them into the following folder: \Steam\steamapps\common\The Binding of Isaac Rebirth\resources\scripts
 3. Confirm the warning that the main.lua file is replaced. _If you dont get the warning, you did something wrong!_
 ![image](https://github.com/wofsauge/External-Item-Descriptions/assets/245725/64df6755-3287-4e47-a1ec-c58539ed6290)
