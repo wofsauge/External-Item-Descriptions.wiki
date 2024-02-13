@@ -14,7 +14,9 @@ If you still encounter issues with the installation process, please try to fix c
    - Repentance: ..\The Binding of Isaac Rebirth\mods\external item descriptions\
    - Afterbirth+: ..\Documents\My Games\Binding of Isaac Afterbirth+ Mods\external item descriptions\
 
-   The folder should now look like shown on the screenshot
+   The folder should now look like shown on the screenshot. 
+
+   **Make sure that when extracting the .zip file, you only have ONE "external item descriptions" folder, not two inside one another. Otherwise, the mod will not work!!!**
 4. Start the game
 
 ![unknown](https://user-images.githubusercontent.com/245725/219802422-2b3719ba-c587-4812-99a0-b6ea8b34054b.png)
