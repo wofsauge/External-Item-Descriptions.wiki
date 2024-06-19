@@ -8,7 +8,14 @@ If you still encounter issues with the installation process, please try to fix c
 3. Start the game. This will install the mod automatically and will keep it up-to-date.
 
 ## Epic Games / GOG / Cracked
-1. Download the most recent version of the mod: https://github.com/wofsauge/External-Item-Descriptions/releases
+1. Download the correct version of the mod.
+   - **Epic Games** (latest version): https://github.com/wofsauge/External-Item-Descriptions/releases
+   - **GOG** (1.7.8a): https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.42
+   - **Cracked**:
+      - make sure you have the latest version of the game installed. Its Binding of Isaac: Repentance v1.7.9b.J835
+      - you can find the game version, by looking into the `log.txt` file found here: `C:\Users\[username]\Documents\My Games\Binding of Isaac Repentance\`
+the line in the file looks like this: `[INFO] - Binding of Isaac: Repentance v1.7.9b.J835`
+      - If you want to have EID for older game versions, you can get them here: [`latest(1.7.9b.J835)`](https://github.com/wofsauge/External-Item-Descriptions/releases) [`1.7.9a`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.47) [`1.7.9`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.46) [`1.7.8a`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.42)
 2. Extract the content of the "external.item.descriptions.zip" file
 3. Put the folder "external item descriptions" into your mods folder like this:
    - Repentance: ..\The Binding of Isaac Rebirth\mods\external item descriptions\
