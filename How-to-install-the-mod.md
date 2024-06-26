@@ -9,8 +9,7 @@ If you still encounter issues with the installation process, please try to fix c
 
 ## Epic Games / GOG / Cracked
 1. Download the correct version of the mod.
-   - **Epic Games** (latest version): https://github.com/wofsauge/External-Item-Descriptions/releases
-   - **GOG** (1.7.8a): https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.42
+   - **Epic Games** or **GOG** (1.7.8a): https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.42
    - **Cracked**:
       - make sure you have the latest version of the game installed. Its Binding of Isaac: Repentance v1.7.9b.J835
       - you can find the game version, by looking into the `log.txt` file found here: `C:\Users\[username]\Documents\My Games\Binding of Isaac Repentance\`
