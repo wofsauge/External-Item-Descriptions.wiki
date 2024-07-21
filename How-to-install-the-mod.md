@@ -7,6 +7,8 @@ If you still encounter issues with the installation process, please try to fix c
 2. Press the green "Subscribe" button
 3. Start the game. This will install the mod automatically and will keep it up-to-date.
 
+If you want to install the mod manually, follow the guide below for the "cracked" installation instructions, and use the [`latest(1.7.9b.J835)`](https://github.com/wofsauge/External-Item-Descriptions/releases) mod version.
+
 ## Epic Games / GOG / Cracked
 1. Download the correct version of the mod.
    - **Epic Games** or **GOG** (1.7.8a): https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.42
