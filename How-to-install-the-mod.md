@@ -17,6 +17,7 @@ If you want to install the mod manually, follow the guide below for the "cracked
       - you can find the game version, by looking into the `log.txt` file found here: `C:\Users\[username]\Documents\My Games\Binding of Isaac Repentance\`
 the line in the file looks like this: `[INFO] - Binding of Isaac: Repentance v1.7.9b.J835`
       - If you want to have EID for older game versions, you can get them here: [`latest(1.7.9b.J835)`](https://github.com/wofsauge/External-Item-Descriptions/releases) [`1.7.9a`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.47) [`1.7.9`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.46) [`1.7.8a`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.42)
+      - If you are on version 1.7.9c, you downloaded a version of the game that got removed by the devs themselfs, because it destroyed half of the modding API and a lot of mods. To fix that, download another version of the game, preferably 1.7.9b.J835 (latest)
 2. Extract the content of the "external.item.descriptions.zip" file
 3. Put the folder "external item descriptions" into your mods folder like this:
    - Repentance: ..\The Binding of Isaac Rebirth\mods\external item descriptions\
