@@ -34,3 +34,8 @@ Copy the contents of the path from step 1 to the path listed in step 2. Start up
 
 ![image](https://github.com/user-attachments/assets/8a2e4ac9-579d-4d1a-b8aa-0120045741a0)
 
+
+***
+
+
+Special Thanks to _sadpidge_ for providing a detailed installation instruction for the Steam deck
