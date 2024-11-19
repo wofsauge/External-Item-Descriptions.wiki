@@ -1,5 +1,3 @@
-# Install the mod (Repentance+ Beta)
-
 _The following information is subject to change, depending on upcoming patches to the game_
 
 Installing mods in Repentance+ is a manual process that needs to be done by the user. 
