@@ -8,6 +8,7 @@ Installing mods in Repentance+ is a manual process that needs to be done by the 
 * Any mods installed into the Repentance+ mods folder will not automatically update, because the auto-update feature of mods is disabled in Repentance+.
 * Mods can not be used in Online-Coop
 * A lot of mods will probably not work, as some API features where broken by the DLC
+* If you do have non-english characters in your windows username, than mods will not work at all. not even when installed properly. (This is already reported to the game devs and they will hopefully fix this in an upcoming patch)
 
 ***
 
