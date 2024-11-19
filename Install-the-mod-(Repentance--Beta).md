@@ -5,6 +5,7 @@ Installing mods in Repentance+ is a manual process that needs to be done by the 
 ## ! WARNING ! - Read before you continue!
 
 * **Just subscribing to a mod on the Steam workshop will not install it on Repentance+! You need to manually install them into the correct folder!**
+* Repentance+ does not automatically download Workshop mod updates. You need to disable Repentance+ DLC, start Repentance to download mod updates and then reinstall Repentance+ and all mods you want to use in the DLC.
 * Any mods installed into the Repentance+ mods folder will not automatically update, because the auto-update feature of mods is disabled in Repentance+.
 * Mods can not be used in Online-Coop
 * A lot of mods will probably not work, as some API features where broken by the DLC
