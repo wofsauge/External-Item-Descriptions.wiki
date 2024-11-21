@@ -39,7 +39,8 @@ Steam Deck (Linux): `/home/deck/.steam/steam/steamapps/compatdata/250900/pfx/dri
 ### Step 3:
 Copy the contents of the path from step 1 to the path listed in step 2. Start up Isaac and you should see your mods available in the mod list. 
 
-![image](https://github.com/user-attachments/assets/8a2e4ac9-579d-4d1a-b8aa-0120045741a0)
+![image](https://github.com/user-attachments/assets/338d15ed-64c6-403c-a9a5-b403902d691a)
+
 
 
 ***
