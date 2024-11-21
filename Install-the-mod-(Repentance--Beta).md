@@ -26,6 +26,7 @@ Windows: `..\Steam\steamapps\common\The Binding of Isaac Rebirth\mods`
 Steam Deck (Linux): `/home/deck/.steam/steam/steamapps/workshop/content/250900/`
 
 **Alternatively**: In Steam, right-click on the library entry of the game and choose "Manage" -> "Browse local files". There, you will find the game files and the "mods" folder.
+
 ![image](https://github.com/user-attachments/assets/e9fc9fbf-5e83-48c1-9e6d-4dd51ec9bd60)
 
 
