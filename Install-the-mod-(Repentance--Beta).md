@@ -21,7 +21,7 @@ The following steps show you how to install all the mods you had installed on Re
 
 Navigate to the path below. This is where your Steam workshop mods are stored. Leave this open as we'll need to copy the contents to another folder later on.
 
-Windows: `D:\Programme\Steam\steamapps\common\The Binding of Isaac Rebirth\mods`
+Windows: `..\Steam\steamapps\common\The Binding of Isaac Rebirth\mods`
 
 Steam Deck (Linux): `/home/deck/.steam/steam/steamapps/workshop/content/250900/`
 
