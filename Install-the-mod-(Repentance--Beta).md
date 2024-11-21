@@ -29,7 +29,6 @@ Steam Deck (Linux): `/home/deck/.steam/steam/steamapps/workshop/content/250900/`
 
 ![image](https://github.com/user-attachments/assets/e9fc9fbf-5e83-48c1-9e6d-4dd51ec9bd60)
 
-
 ### Step 2:
 In another tab/window, navigate to the path below. This is where your Steam workshop mods from the folder mentioned in step 1 need to be copied to.
 
@@ -45,6 +44,5 @@ Copy the contents of the path from step 1 to the path listed in step 2. Start up
 
 
 ***
-
 
 Special Thanks to _sadpidge_ for providing a detailed installation instruction for the Steam deck
