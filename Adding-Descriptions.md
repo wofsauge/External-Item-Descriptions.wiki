@@ -12,6 +12,17 @@ The order is as follows:
 
 `1. Info added using Entity:GetData()["EID_Description"]` > `2. Info added using functions` > `3. Infos added using Legacy method` > `4. Infos from EID language pack files` > `5. Infos taken from the Game's XML files`
 
+
+
+### Custom Callbacks for mods that load before EID
+For **mods that load before EID**, all EID calls need to happen after EID finished loading. For that purpose, the custom callback `EID_POST_LOAD` can be used (Repentance exclusive):
+```lua
+ACoolMod:AddCallback("EID_POST_LOAD", function()
+    -- This gets called after EID loads!
+end)
+```
+Alternatively, build in callbacks like [MC_POST_GAME_STARTED](https://wofsauge.github.io/IsaacDocs/rep/enums/ModCallbacks.html#mc_post_game_started) can be used as well.
+
 # Pre requirement
 It is important to check if EID is loaded before calling any function. To do this, encase any EID function calls in an if-statement:
 ```lua
