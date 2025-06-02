@@ -8,9 +8,9 @@ Welcome to the External Item Descriptions wiki!
 ***
 This wiki contains a lot of useful examples and guides that can help you use this mod in an optimal way.
 
-**Further examples** can be found in the `eid_debugging.lua` file, which contains working examples for a lot of features.
+**Further examples** can be found in the `features/eid_debugging.lua` file, which contains working examples for a lot of features.
 
-**API**: All API functions are found in the `eid_api.lua` file. They are all documented and should be easy to understand. If you need more details please contact me.
+**API**: All API functions are found in the `features/eid_api.lua` file. They are all documented and should be easy to understand. If you need more details please contact me.
 
 ***
 
