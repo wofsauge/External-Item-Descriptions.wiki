@@ -46,10 +46,10 @@ EID:addCard(id, description, itemName, language)
 -- For pilleffect ids.   Optional parameters: itemName, language
 EID:addPill(id, description, itemName, language)
 ```
-* **id** is refering to the specific subType of the entity.
+* **id** is referring to the specific subType of the entity.
 * **description** is a string containing the itemdescription. See more on that [>>> further down <<<](https://github.com/wofsauge/External-Item-Descriptions/wiki/How-to-add-descriptions#descriptions-and-formatting)
 * **itemName** (Optional) Can be used to define a custom name. If not set, the mod takes the name from the ingame ItemConfig (XML-files)
-* **language** (Optional) Can be used to add the description into a specific language-pack. Default is `en_us`(english) 
+* **language** (Optional) Can be used to add the description into a specific language-pack. Default is `en`(english) 
     * List of available translations: [Translations](https://github.com/wofsauge/External-Item-Descriptions/wiki/Translations)
 
 
