@@ -19,7 +19,7 @@ Tutorials:
 * [Quick guide: Create a Language pack](https://github.com/wofsauge/External-Item-Descriptions/wiki/Quick-guide:-Create-a-Language-pack)
 * [Add Transformations](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Transformations)
 * [Add Markup (Icons, Colors, Shortcuts)](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Markup)
-* [Adding Pill colors and Card front icons](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Pillcolor--and-Cardfront--Icons)
+* [Adding Pill colors and Card front icons](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Pill-colors-and-Card-front-icons)
 * [Adding a Birthright](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-a-Birthright)
 * [Modify descriptions](https://github.com/wofsauge/External-Item-Descriptions/wiki/Description-Modifiers)
 * [Editing Mod Indicator](https://github.com/wofsauge/External-Item-Descriptions/wiki/Edit-your-Mod-Indicator-and-Icon)
