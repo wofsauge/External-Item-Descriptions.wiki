@@ -10,7 +10,11 @@ This wiki contains a lot of useful examples and guides that can help you use thi
 
 **Further examples** can be found in the `features/eid_debugging.lua` file, which contains working examples for a lot of features.
 
-**API**: All API functions are found in the `features/eid_api.lua` file. They are all documented and should be easy to understand. If you need more details please contact me.
+**API**: Most API functions are found in the `features/eid_api.lua` file. They are all documented. 
+
+An auto-generated documentation of all functions can be found here: [API Documentation](https://github.com/wofsauge/External-Item-Descriptions/wiki/API-Documentation)
+
+If you need more details please contact us on discord.
 
 ***
 
