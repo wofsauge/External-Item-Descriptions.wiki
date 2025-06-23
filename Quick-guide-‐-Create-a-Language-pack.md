@@ -2,9 +2,9 @@
  To find the description files, go into the folder of the mod and then into the "descriptions" folder. In there, there are two subfolders: "ab+", which contains all descriptions for ab+ content, and "rep", which contains descriptions relevant to Repentance. This includes new items and features, but also descriptions for existing items of which the effect got changed with Repentance.
 
 ## Create a new translation pack
-0. Find out what your language code is using this Website: found here: https://partner.steamgames.com/doc/store/localization/languages. For example, the Language code for English is "en". For Hungarian it would be "hu".
+0. Find out what your language code is using this Website: found here: https://partner.steamgames.com/doc/store/localization/languages. For example, the Language code for English is "en_us. For Hungarian it would be "hu".
 1. to create a new language file, you simply need to create a copy of the "en.lua" files inside the "descriptions" folders and name them like your language code. for example: "hu.lua" for Hungarian.
-2. Open the renamed file and change the first variable `languageCode` from "en" to your language code. In this case "hu"
+2. Open the renamed file and change the first variable `languageCode` from "en_us to your language code. In this case "hu"
 3. Change the `EID.descriptions[languageCode].languageName` variable, to change the display name of the Language in MCM.
 3. Lastly, go into the "features" folder of the mod, and open the "eid_language_manager.lua" file. At the top of the file, add your language code to the `EID.Languages` table. Now you can use MCM to select your language or use your languagecode in the eid_config.lua file to select your language.
 

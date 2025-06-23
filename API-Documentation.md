@@ -1347,7 +1347,7 @@ Adds a character specific description for the item "Birthright"
 *@param*	 __characterId__	 PlayerType
 *@param*	 __description__	 string
 *@param*	 __playerName?__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1372,7 +1372,7 @@ Adds a description for a card/rune
 *@param*	 __id__	 Card
 *@param*	 __description__	 string
 *@param*	 __itemName?__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1390,7 +1390,7 @@ Adds character specific information, which can be viewed in the Item Reminder
 *@param*	 __characterId__	 PlayerType
 *@param*	 __description__	 string
 *@param*	 __playerName?__	 string @Default: "Modded Character"
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1401,7 +1401,7 @@ Adds a description for a collectible.
 *@param*	 __id__	 CollectibleType
 *@param*	 __description__	 string
 *@param*	 __itemName__	 string?
-*@param*	 __language__	 EID_LanguageCode? @Default: "en"
+*@param*	 __language__	 EID_LanguageCode? @Default: "en_us
 
 ---
 
@@ -1448,13 +1448,13 @@ Adds a custom poop spell to T???'s poop descriptions.
 This spell should be added with the "Custom Poop API" library to actually appear in-game.
 Example:
 ```lua
-EID:addCustomPoopSpell("MYPOOP", "I Made This Poop", "{{PoopSpell1}}", "Can be throwed to deal damage", "en")
+EID:addCustomPoopSpell("MYPOOP", "I Made This Poop", "{{PoopSpell1}}", "Can be throwed to deal damage", "en_us)
 ```
 *@param*	 __token__	 string @The name of the spell in the Custom Poop API code
 *@param*	 __name__	 string @The name of the spell as it should appear in the description
 *@param*	 __icon__	 string @Markup icon of the poop
 *@param*	 __description__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1487,7 +1487,7 @@ Adds a description for a an arbitrary Entity
 *@param*	 __subtype?__	 integer @If `nil` or `-1`, it will affect all subtypes of that entity
 *@param*	 __entityName__	 string
 *@param*	 __description__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1526,7 +1526,7 @@ Adds a new grid entity description entry.
 *@param*	 __variant__	 integer
 *@param*	 __name__	 string
 *@param*	 __description__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1556,7 +1556,7 @@ Adds a horsepill-specific description for a PillEffect
 *@param*	 __id__	 PillEffect
 *@param*	 __description__	 string
 *@param*	 __itemName?__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1593,7 +1593,7 @@ Adds a description for a PillEffect id
 *@param*	 __id__	 PillEffect
 *@param*	 __description__	 string
 *@param*	 __itemName?__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1681,7 +1681,7 @@ Adds a description for a trinket.
 *@param*	 __id__	 TrinketType
 *@param*	 __description__	 string
 *@param*	 __itemName?__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
@@ -1835,7 +1835,7 @@ Returns an inlineIcon Object or nil if no parsing was possible
 Creates a new transformation with a given unique name and a display name
 *@param*	 __uniqueName__	 string
 *@param*	 __displayName__	 string
-*@param*	 __language?__	 EID_LanguageCode @Default: "en"
+*@param*	 __language?__	 EID_LanguageCode @Default: "en_us
 
 ---
 
