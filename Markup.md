@@ -76,9 +76,9 @@ local myDescription = "Some text with my item icon {{Collectible"..itemId .."}}"
 **Icon Backgrounds**
 
 Its possible to add background images into dynamic icons, by adding an entry to the `EID.MarkupBackgroundKeywords` table.
-Right now, we support "Book of Virtues" as a background image.
+Right now, we support "Book of Virtues" as a background image with the keyword `Virtues`.
 
-To add a background to an icon, simply add the Keyword from the table in front of the markup name. 
+To add a background to an icon, simply add the keyword from the table in front of the markup name. 
 
 **Example**: `{{VirtuesCollectible655}}` = <img width="53" height="38" alt="grafik" src="https://github.com/user-attachments/assets/f3ff24b6-4e5b-45ae-ba55-862953a7a950" />
 
