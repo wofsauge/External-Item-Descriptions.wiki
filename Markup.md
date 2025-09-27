@@ -16,7 +16,9 @@ Some frequently used markup objects do have shortcut representations to make it 
 * `{{CR}}` = {{ColorReset}} = Color reset (see Color Paragraph)
 * `\7` or `\007` = Bulletpoint character (circle)
 * `ǂ` = {{Hashtag}} = adds a # Hashtag into the description without causing the start of a new line
-* {{Blank}} = Invisible Icon 
+* `{{Blank}}` = Invisible Icon 
+* `{{IND}}` = {{Indent}} = Indents a bullet point. Multiple indent markups in one line can be used to indent a line multiple times
+
 
 # Colors
 Colors are
