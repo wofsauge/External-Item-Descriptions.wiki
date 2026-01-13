@@ -52,3 +52,16 @@ EID:createTransformation("NewTransform1", "New transformation")
 ```
 ![custom icon](https://user-images.githubusercontent.com/245725/99463372-e102e180-2935-11eb-90d1-7d79f52577e1.png)
 
+## Change the number of required items for a transformation
+You can define the number of required items for a transformation, by adding an entry of your transformation in the "EID.TransformationData" table.
+
+Example:
+```lua
+local transformationID = "MyCoolTransformation"
+EID:createTransformation(transformationID , "Cool Transformation")
+EID.TransformationData[transformationID] = {NumNeeded = 5}
+
+-- for testing purposes, we add "Sad Onion" to our transformation item pool
+EID:assignTransformation("collectible", 1,  transformationID) 
+```
+<img width="353" height="101" alt="grafik" src="https://github.com/user-attachments/assets/03748958-d82a-4449-8732-9564e1f9f39f" />
