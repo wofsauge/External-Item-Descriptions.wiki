@@ -15,7 +15,7 @@ If you want to install the mod manually, follow the guide below for the "cracked
    - **Cracked**:
       - make sure you have the latest version of the game installed. Its Binding of Isaac: Repentance+ v1.9.7.17.J460
       - you can find the game version, by looking into the `log.txt` file found here: `C:\Users\[username]\Documents\My Games\Binding of Isaac Repentance\`
-the line in the file looks like this: `[INFO] - Binding of Isaac: Repentance+ v1.9.7.11.J269`
+the line in the file looks like this: `[INFO] - Binding of Isaac: Repentance+ v1.9.7.17.J460`
       - If you want to have EID for older game versions, you can get them here: [`latest`](https://github.com/wofsauge/External-Item-Descriptions/releases) [`1.7.9a`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.47) [`1.7.9`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.46) [`1.7.8a`](https://github.com/wofsauge/External-Item-Descriptions/releases/tag/V4.42)
       - If you are on version 1.7.9c, you downloaded a version of the game that got removed by the devs themselfs, because it destroyed half of the modding API and a lot of mods. To fix that, download another version of the game, preferably 1.7.9b.J835 or 1.9.7.17.J460 (latest)
 2. Extract the content of the "external.item.descriptions.zip" file
