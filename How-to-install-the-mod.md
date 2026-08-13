@@ -41,6 +41,8 @@ Rebirth and Afterbirth have no modding API, which prevents us from executing cod
 
 ![image](https://user-images.githubusercontent.com/245725/224491224-aa3a751b-e2c8-4c23-b7ab-d1e42349aa88.png)
 
+## iOS (Repentance)
+The iOS port of EID for Repentance can be found here: https://github.com/emp0ry/IsaacExternalItemDescriptionsiOS/releases/latest
 
 ## iOS (Rebirth)
 **Credits to syfex for documenting**
