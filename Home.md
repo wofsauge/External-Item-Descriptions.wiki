@@ -21,7 +21,7 @@ If you need more details please contact us on discord.
 Tutorials:
 * [Add Descriptions](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-descriptions)
 * [String vs. Long String](https://github.com/wofsauge/External-Item-Descriptions/wiki/String-vs.-Long-Strings-in-Lua)
-* [Quick guide: Create a Language pack](https://github.com/wofsauge/External-Item-Descriptions/wiki/Quick-guide:-Create-a-Language-pack)
+* [Quick guide: Create a Language pack](https://github.com/wofsauge/External-Item-Descriptions/wiki/Quick-guide-%E2%80%90-Create-a-Language-pack)
 * [Add Transformations](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Transformations)
 * [Add Markup (Icons, Colors, Shortcuts)](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Markup)
 * [Adding Pill colors and Card front icons](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Pill-colors-and-Card-front-icons)
