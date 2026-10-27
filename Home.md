@@ -27,6 +27,7 @@ Tutorials:
 * [Adding Pill colors and Card front icons](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-Pill-colors-and-Card-front-icons)
 * [Adding a Birthright](https://github.com/wofsauge/External-Item-Descriptions/wiki/Adding-a-Birthright)
 * [Modify descriptions](https://github.com/wofsauge/External-Item-Descriptions/wiki/Description-Modifiers)
+* [Conditional descriptions](https://github.com/wofsauge/External-Item-Descriptions/wiki/Conditionals)
 * [Editing Mod Indicator](https://github.com/wofsauge/External-Item-Descriptions/wiki/Edit-your-Mod-Indicator-and-Icon)
 
 Information:
